@@ -1,0 +1,308 @@
+/* Devenzi Reviews on the page. Everything sits under .dzr; where themes reach in hard (images, buttons, links) the
+   double class .dzr.dzr and explicit values hold. The widget adapts to its column (container queries), not to the
+   window. Visitors' elements follow the customer's colour (--dzr-accent), never Devenzi's. */
+
+.dzr {
+	--dzr-accent: #1f2937;
+	--dzr-accent-ink: #fff;
+	--dzr-gold: #f5b301;
+	--dzr-card: #fff;
+	--dzr-ink: #1f2937;
+	--dzr-ink-2: #5b6474;
+	--dzr-line: rgba(15, 23, 42, .08);
+	--dzr-radius: 14px;
+	--dzr-shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 0 0 1px rgba(15, 23, 42, .06);
+	--dzr-gap: 16px;
+	box-sizing: border-box;
+	margin: 1.5em 0;
+	color: inherit;
+	font-size: 15px;
+	line-height: 1.55;
+	text-align: left;
+}
+.dzr *, .dzr *::before, .dzr *::after { box-sizing: border-box; }
+.dzr.dzr p { margin: 0; }
+.dzr.dzr a { color: inherit; text-decoration: none; box-shadow: none; }
+
+/* Card looks. */
+.dzr--card-dark { --dzr-card: #141a26; --dzr-ink: #f1f4f9; --dzr-ink-2: #a3adbd; --dzr-line: rgba(255, 255, 255, .1); --dzr-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 0 0 1px rgba(255, 255, 255, .06); }
+.dzr--card-plain { --dzr-card: transparent; --dzr-ink: inherit; --dzr-ink-2: color-mix(in srgb, currentColor 62%, transparent); --dzr-line: color-mix(in srgb, currentColor 14%, transparent); --dzr-shadow: inset 0 0 0 1px var(--dzr-line); color: inherit; }
+.dzr--card-plain:not([style*="--dzr-accent"]) { --dzr-accent: currentColor; }
+.dzr--card-plain:not([style*="--dzr-accent"]) .dzr-btn { color: var(--dzr-ink, inherit); background: color-mix(in srgb, currentColor 10%, transparent); }
+.dzr--r-s { --dzr-radius: 6px; }
+.dzr--r-l { --dzr-radius: 22px; }
+.dzr--sh-none { --dzr-shadow: none; }
+.dzr--sh-none.dzr--card-light { --dzr-card: #f5f6f8; }
+.dzr--sh-float { --dzr-shadow: 0 14px 34px -14px rgba(15, 23, 42, .32), 0 0 0 1px rgba(15, 23, 42, .05); }
+.dzr--card-dark.dzr--sh-float { --dzr-shadow: 0 16px 36px -14px rgba(0, 0, 0, .6), 0 0 0 1px rgba(255, 255, 255, .06); }
+.dzr--stars-accent { --dzr-gold: var(--dzr-accent); }
+
+.dzr-in { container-type: inline-size; }
+
+/* Stars: grey row, the filled row on top cut to the rating. */
+.dzr-stars { position: relative; display: inline-block; flex: none; width: 90px; height: 18px; vertical-align: middle; line-height: 0; }
+.dzr-stars--s { width: 75px; height: 15px; }
+.dzr-stars svg { display: block; width: 90px; height: 18px; max-width: none; }
+.dzr-stars--s svg { width: 75px; height: 15px; }
+.dzr-stars-off { color: color-mix(in srgb, var(--dzr-ink-2) 30%, transparent); }
+.dzr-stars-off svg, .dzr-stars-on svg { fill: currentColor; }
+.dzr-stars-on { position: absolute; inset: 0 auto 0 0; overflow: hidden; color: var(--dzr-gold); }
+
+/* Head. */
+.dzr-head { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-bottom: 18px; }
+.dzr-score { display: flex; align-items: center; gap: 12px; }
+.dzr-num { font-size: 40px; font-weight: 700; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.dzr-score-side { display: flex; flex-direction: column; gap: 4px; }
+.dzr-count { font-size: 13px; color: color-mix(in srgb, currentColor 62%, transparent); }
+.dzr-on { font-weight: 600; }
+.dzr-head-text { flex: 1 1 160px; min-width: 0; }
+.dzr-name { display: block; font-size: 17px; font-weight: 650; line-height: 1.3; }
+.dzr-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.dzr-links--foot { margin-top: 18px; }
+.dzr.dzr .dzr-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: min(var(--dzr-radius), 12px); background: var(--dzr-accent); color: var(--dzr-accent-ink); font-size: 14px; font-weight: 600; line-height: 1; transition: filter .12s; }
+.dzr.dzr .dzr-btn:hover { filter: brightness(1.12); }
+.dzr.dzr .dzr-more { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 600; }
+.dzr.dzr .dzr-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+.dzr-ic { width: 16px; height: 16px; flex: none; }
+
+/* A review. */
+.dzr-track { display: grid; gap: var(--dzr-gap); }
+.dzr-card { color: var(--dzr-ink); display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 20px; border-radius: var(--dzr-radius); background: var(--dzr-card); box-shadow: var(--dzr-shadow); }
+.dzr-author { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.dzr.dzr .dzr-author > .dzr-author-link { flex: 1 1 auto; }
+/* A review in another language than the page: its code, quiet, at the end of the author line. */
+/* position: relative keeps the hidden name for screen readers inside the card: without it, a card outside the carousel's
+   view would push the whole page wider (seen in 1.2.0–1.3.0). */
+.dzr.dzr .dzr-lang { position: relative; flex: none; margin-left: auto; padding: 1px 6px; border-radius: 4px; box-shadow: inset 0 0 0 1px var(--dzr-line); color: var(--dzr-ink-2); font-size: 11px; font-weight: 600; letter-spacing: .06em; line-height: 1.5; }
+.dzr.dzr .dzr-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.dzr.dzr .dzr-author-link { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.dzr.dzr a.dzr-author-link:hover .dzr-author-name { text-decoration: underline; text-underline-offset: 3px; }
+.dzr.dzr .dzr-avatar { display: block; flex: none; width: 40px; height: 40px; max-width: none; margin: 0; border-radius: 50%; object-fit: cover; }
+.dzr.dzr .dzr-avatar--letter { display: grid; place-items: center; background: hsl(var(--dzr-h, 210) 55% 88%); color: hsl(var(--dzr-h, 210) 45% 28%); font-size: 17px; font-weight: 700; line-height: 1; }
+.dzr--card-dark .dzr-avatar--letter { background: hsl(var(--dzr-h, 210) 35% 30%); color: hsl(var(--dzr-h, 210) 70% 88%); }
+.dzr-who { display: flex; flex-direction: column; min-width: 0; }
+.dzr-author-name { overflow: hidden; font-weight: 650; line-height: 1.3; white-space: nowrap; text-overflow: ellipsis; }
+.dzr-when { font-size: 13px; color: var(--dzr-ink-2); }
+.dzr-text { font-size: 15px; overflow-wrap: anywhere; }
+.dzr.dzr .dzr-text p + p { margin-top: .6em; }
+.dzr-js .dzr-text--short, .dzr-js .dzr-text--medium { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; }
+.dzr-js .dzr-text--short { -webkit-line-clamp: 3; line-clamp: 3; }
+.dzr-js .dzr-text--medium { -webkit-line-clamp: 6; line-clamp: 6; }
+.dzr-js .dzr-text.is-open { display: block; }
+.dzr.dzr .dzr-read { all: unset; align-self: flex-start; margin-top: -4px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.dzr.dzr .dzr-read:hover { text-decoration: underline; text-underline-offset: 3px; }
+.dzr-tr { margin-top: auto; font-size: 13px; color: var(--dzr-ink-2); }
+.dzr-tr summary { display: inline-flex; align-items: center; gap: 6px; list-style: none; cursor: pointer; }
+.dzr-tr summary::-webkit-details-marker { display: none; }
+.dzr-tr summary:hover { color: var(--dzr-ink); }
+.dzr-tr[open] summary { margin-bottom: 6px; }
+.dzr-tr-text { padding-left: 10px; box-shadow: inset 2px 0 0 var(--dzr-line); font-style: italic; }
+
+/* Google's AI summary: above the reviews, in the card colour, Google's disclosure and "Report" below. */
+.dzr-sum { margin: 0 0 var(--dzr-gap); padding: 16px 18px; border-radius: var(--dzr-radius); background: var(--dzr-card); box-shadow: var(--dzr-shadow); color: var(--dzr-ink); }
+.dzr.dzr .dzr-sum-text { display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; line-height: 1.55; }
+.dzr-sum-text .dzr-ic { width: 18px; height: 18px; margin-top: 3px; color: var(--dzr-accent); }
+.dzr--card-dark .dzr-sum-text .dzr-ic, .dzr--skin-glass .dzr-sum-text .dzr-ic, .dzr--skin-night .dzr-sum-text .dzr-ic { color: var(--dzr-gold); }
+.dzr.dzr .dzr-sum-foot { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0 28px; font-size: 12px; color: var(--dzr-ink-2); }
+.dzr.dzr .dzr-sum-flag { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
+.dzr--skin-minimal .dzr-sum { padding: 0 0 16px; border-radius: 0; box-shadow: none; background: transparent; }
+.dzr--skin-quote .dzr-sum-text { font-family: var(--dzr-serif); font-size: 17px; font-style: italic; }
+.dzr--skin-bubble .dzr-sum, .dzr--skin-polaroid .dzr-sum { border-radius: min(var(--dzr-radius), 14px); }
+
+/* Note on how the reviews were chosen, and the source. */
+.dzr.dzr .dzr-note { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; margin-top: 14px; font-size: 12px; color: color-mix(in srgb, currentColor 62%, transparent); }
+.dzr.dzr .dzr-note a { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 3px; }
+.dzr.dzr .dzr-note a:hover { text-decoration-color: currentColor; }
+/* Google Maps attribution – fixed by Google's Places policies, so no style may change it: Roboto (or the theme's
+   sans-serif), weight 400, 12 px, #5E5E5E on its own white ground (contrast 6.4:1) or white on a dark ground
+   (glass, night, dark cards). Never coloured in the style's colours, never covered. */
+.dzr.dzr .dzr-attr { display: inline-block; margin-left: auto; padding: 1px 7px; border-radius: 6px; background: #fff; color: #5e5e5e; font-family: Roboto, var(--wp--preset--font-family--body, system-ui), Arial, sans-serif; font-size: 12px; font-style: normal; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; text-decoration: none; opacity: 1; filter: none; transform: none; }
+.dzr.dzr--card-dark .dzr-attr, .dzr.dzr--skin-glass .dzr-attr, .dzr.dzr--skin-night .dzr-attr { background: rgba(10, 14, 22, .78); color: #fff; }
+
+.dzr.dzr .dzr-demo { display: inline-flex; margin-bottom: 12px; padding: 4px 10px; border-radius: 999px; background: #fff4e0; color: #8a4b00; font-size: 12px; font-weight: 600; }
+.dzr-empty { color: var(--dzr-ink); display: flex; flex-direction: column; gap: 4px; padding: 20px; border-radius: var(--dzr-radius); background: color-mix(in srgb, var(--dzr-ink-2) 8%, transparent); font-size: 14px; }
+.dzr-empty span { color: var(--dzr-ink-2); }
+.dzr-problem { margin: 0 0 1.5em; padding: 14px 16px; border-radius: 12px; background: #fff4e0; color: #5c3600; font-size: 14px; line-height: 1.5; }
+.dzr-problem small { display: block; margin-top: 2px; opacity: .75; }
+
+/* Carousel: a row that scrolls; previous/next once the script runs. */
+.dzr--carousel .dzr-track { grid-auto-flow: column; grid-auto-columns: 86%; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding: 0 2px; padding: 2px 2px 14px; margin: -2px -2px -14px; }
+.dzr-js.dzr--carousel .dzr-track { scrollbar-width: none; }
+.dzr-js.dzr--carousel .dzr-track::-webkit-scrollbar { display: none; }
+.dzr--carousel .dzr-card { scroll-snap-align: start; }
+/* Focus: a light and a dark ring together, so it shows on any page and with every style and accent colour. */
+.dzr--carousel .dzr-track:focus-visible { outline: none; box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1d2327; border-radius: var(--dzr-radius); }
+@container (min-width: 560px) { .dzr--carousel .dzr-track { grid-auto-columns: calc((100% - var(--dzr-gap)) / 2); } }
+@container (min-width: 860px) { .dzr--carousel .dzr-track { grid-auto-columns: calc((100% - 2 * var(--dzr-gap)) / 3); } }
+@container (min-width: 1180px) { .dzr--carousel .dzr-track { grid-auto-columns: calc((100% - 3 * var(--dzr-gap)) / 4); } }
+.dzr-nav { display: flex; justify-content: flex-end; gap: 8px; margin-top: 14px; }
+.dzr-nav[hidden] { display: none; }
+.dzr.dzr .dzr-nav-btn { all: unset; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--dzr-card); color: var(--dzr-ink); box-shadow: var(--dzr-shadow); cursor: pointer; transition: background .12s, opacity .12s; }
+.dzr--card-plain .dzr-nav-btn { background: color-mix(in srgb, currentColor 8%, transparent); }
+.dzr.dzr .dzr-nav-btn:hover { background: color-mix(in srgb, var(--dzr-ink) 8%, var(--dzr-card)); }
+.dzr.dzr .dzr-nav-btn:focus-visible, .dzr.dzr .dzr-btn:focus-visible, .dzr.dzr .dzr-read:focus-visible { outline: none; box-shadow: 0 0 0 2px #fff, 0 0 0 4px #1d2327; }
+.dzr.dzr .dzr-nav-btn:disabled { opacity: .35; cursor: default; }
+.dzr-nav-btn .dzr-ic { width: 18px; height: 18px; }
+
+/* Grid: columns as wide as they fit, each card as tall as its text. */
+.dzr--grid .dzr-track { display: block; columns: 1; column-gap: var(--dzr-gap); }
+.dzr--grid .dzr-card { break-inside: avoid; margin-bottom: var(--dzr-gap); }
+@container (min-width: 560px) { .dzr--grid .dzr-track { columns: 2; } }
+@container (min-width: 880px) { .dzr--grid .dzr-track { columns: 3; } }
+.dzr.dzr.dzr--grid .dzr-note { margin-top: 0; }
+
+/* List: one below the other; wide, the author stands beside the text. */
+.dzr--list .dzr-track { gap: 12px; }
+@container (min-width: 640px) {
+	.dzr--list .dzr-card { display: grid; grid-template-columns: 210px 1fr; grid-template-areas: "a s" "a t" "a x"; column-gap: 24px; row-gap: 8px; align-items: start; }
+	.dzr--list .dzr-author { grid-area: a; }
+	.dzr--list .dzr-card > .dzr-stars { grid-area: s; }
+	.dzr--list .dzr-text, .dzr--list .dzr-read { grid-column: 2; }
+	.dzr--list .dzr-tr { grid-column: 2; }
+}
+
+/* Badge: the rating as a small card; a click opens all reviews on Google. */
+.dzr--badge { display: block; }
+.dzr.dzr .dzr-badge { display: inline-grid; grid-template-columns: auto auto; grid-template-areas: "g g" "m m" "c c"; gap: 2px 10px; padding: 14px 18px 14px 16px; border-radius: var(--dzr-radius); background: var(--dzr-card); color: var(--dzr-ink); box-shadow: var(--dzr-shadow); transition: box-shadow .12s, transform .12s; }
+.dzr.dzr a.dzr-badge:hover { transform: translateY(-1px); box-shadow: 0 10px 24px -12px rgba(15, 23, 42, .4), 0 0 0 1px rgba(15, 23, 42, .07); }
+.dzr.dzr .dzr-badge-g { grid-area: g; justify-self: start; margin: 0 0 4px -7px; }
+.dzr-badge-main { grid-area: m; display: flex; align-items: center; gap: 8px; }
+.dzr-badge .dzr-num { font-size: 28px; }
+.dzr-badge-count { grid-area: c; font-size: 12.5px; color: var(--dzr-ink-2); }
+.dzr--float { position: fixed; z-index: 9990; bottom: 20px; margin: 0; }
+.dzr--float-left { left: 20px; }
+.dzr--float-right { right: 20px; }
+.dzr.dzr--float .dzr-demo { display: none; }
+.dzr.dzr--badge .dzr-demo { display: table; }
+
+/* ---------------------------------------------------------------------------------------------------------------
+   Styles: the same widget in eight looks – cards, head with the rating and the badge. They work with every layout,
+   and the fine controls (colour, cards, corners, shadow, stars) keep working on top. "classic" is the look above.
+   --------------------------------------------------------------------------------------------------------------- */
+.dzr {
+	--dzr-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+	--dzr-hand: "Segoe Print", "Bradley Hand", Noteworthy, "Chalkboard SE", "Comic Sans MS", cursive;
+}
+
+/* Minimal: only type and air – a hairline between reviews, the author at the end. */
+.dzr.dzr--skin-minimal { --dzr-card: transparent; --dzr-shadow: none; --dzr-ink: inherit; --dzr-ink-2: color-mix(in srgb, currentColor 58%, transparent); --dzr-line: color-mix(in srgb, currentColor 14%, transparent); }
+.dzr--skin-minimal .dzr-in { padding: 18px 0 14px; box-shadow: inset 0 1px 0 var(--dzr-line), inset 0 -1px 0 var(--dzr-line); }
+.dzr--skin-minimal .dzr-card { gap: 8px; padding: 18px 2px 2px; border-radius: 0; box-shadow: inset 0 1px 0 var(--dzr-line); }
+.dzr--skin-minimal .dzr-card > .dzr-stars { order: 1; }
+.dzr--skin-minimal .dzr-text { order: 2; font-size: 16.5px; line-height: 1.6; }
+.dzr.dzr--skin-minimal .dzr-read { order: 3; }
+.dzr--skin-minimal .dzr-tr { order: 4; }
+.dzr--skin-minimal .dzr-author { order: 5; margin-top: 4px; }
+.dzr.dzr--skin-minimal .dzr-avatar { width: 26px; height: 26px; font-size: 12px; }
+.dzr.dzr--skin-minimal .dzr-author-link { gap: 8px; }
+.dzr--skin-minimal .dzr-who { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 8px; }
+.dzr--skin-minimal .dzr-author-name { font-size: 14px; }
+.dzr--skin-minimal .dzr-num { font-size: 52px; font-weight: 300; letter-spacing: -.03em; }
+.dzr.dzr--skin-minimal .dzr-btn { background: transparent; color: inherit; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, currentColor 30%, transparent); }
+.dzr.dzr--skin-minimal[style*="--dzr-accent"] .dzr-btn { color: var(--dzr-accent); box-shadow: inset 0 0 0 1.5px var(--dzr-accent); }
+.dzr.dzr--skin-minimal .dzr-nav-btn { background: transparent; box-shadow: inset 0 0 0 1px var(--dzr-line); color: inherit; }
+.dzr.dzr--skin-minimal .dzr-badge { padding: 10px 4px 12px; border-radius: 0; background: transparent; box-shadow: inset 0 1px 0 var(--dzr-line), inset 0 -1px 0 var(--dzr-line); color: inherit; }
+.dzr--skin-minimal .dzr-badge .dzr-num { font-size: 34px; }
+@container (min-width: 640px) { .dzr--skin-minimal.dzr--list .dzr-card { padding-top: 22px; } }
+
+/* Speech bubble: the review in a bubble, the author below it. */
+.dzr--skin-bubble .dzr-card { gap: 12px; padding: 0; background: transparent; box-shadow: none; border-radius: 0; }
+.dzr--skin-bubble .dzr-card > .dzr-stars { order: 1; margin-left: 4px; }
+.dzr--skin-bubble .dzr-text { order: 2; padding: 0; border: solid transparent; border-width: 16px 18px; border-radius: max(var(--dzr-radius), 14px); background: var(--dzr-card); box-shadow: var(--dzr-shadow); }
+.dzr.dzr--skin-bubble .dzr-read { order: 3; margin: -4px 0 0 18px; }
+.dzr--skin-bubble .dzr-tr { order: 4; margin: 0 0 0 18px; }
+.dzr--skin-bubble .dzr-author { position: relative; order: 5; margin: 6px 0 0 18px; }
+.dzr--skin-bubble .dzr-author::before { content: ""; position: absolute; top: -18px; left: 12px; width: 18px; height: 12px; background: var(--dzr-card); clip-path: polygon(0 0, 100% 0, 15% 100%); filter: drop-shadow(0 1px 0 rgba(15, 23, 42, .06)); }
+.dzr--skin-bubble.dzr--card-plain .dzr-text { box-shadow: inset 0 0 0 1px var(--dzr-line); }
+.dzr--skin-bubble.dzr--card-plain .dzr-author::before { background: var(--dzr-line); }
+@container (min-width: 640px) { .dzr--skin-bubble.dzr--list .dzr-author { margin: 10px 0 0; } .dzr--skin-bubble.dzr--list .dzr-author::before { display: none; } }
+.dzr.dzr--skin-bubble .dzr-badge { display: inline-flex; align-items: center; gap: 12px; padding: 10px 20px 10px 18px; border-radius: 999px; }
+.dzr--skin-bubble .dzr-badge .dzr-num { font-size: 24px; }
+
+/* Magazine: a large quotation mark, the words in a serif, the author signs below a line. */
+.dzr--skin-quote .dzr-card { position: relative; gap: 14px; padding: 34px 24px 20px; }
+.dzr--skin-quote .dzr-card::before { content: "\201C"; position: absolute; top: 2px; left: 18px; font-family: var(--dzr-serif); font-size: 76px; line-height: 1; color: var(--dzr-accent); opacity: .28; pointer-events: none; }
+.dzr--skin-quote .dzr-text { order: 1; font-family: var(--dzr-serif); font-size: 18.5px; line-height: 1.5; }
+.dzr.dzr--skin-quote .dzr-read { order: 2; }
+.dzr--skin-quote .dzr-tr { order: 3; }
+.dzr--skin-quote .dzr-card > .dzr-stars { order: 4; }
+.dzr--skin-quote .dzr-author { order: 5; padding-top: 14px; box-shadow: inset 0 1px 0 var(--dzr-line); }
+.dzr--skin-quote .dzr-author-name { font-family: var(--dzr-serif); font-size: 16px; font-weight: 600; font-style: italic; }
+.dzr--skin-quote .dzr-num, .dzr--skin-quote .dzr-name { font-family: var(--dzr-serif); }
+.dzr--skin-quote .dzr-num { font-size: 50px; font-weight: 600; }
+.dzr--skin-quote .dzr-name { font-size: 20px; font-weight: 600; }
+@container (min-width: 640px) { .dzr--skin-quote.dzr--list .dzr-author { padding-top: 0; box-shadow: none; } }
+
+/* Glass: frosted cards on a gradient made from the site's colour. */
+.dzr.dzr--skin-glass {
+	--dzr-glass: radial-gradient(60% 90% at 0 0, color-mix(in srgb, var(--dzr-accent) 45%, #fff) 0, transparent 62%), radial-gradient(70% 90% at 100% 100%, color-mix(in srgb, var(--dzr-accent) 65%, #000) 0, transparent 70%), linear-gradient(135deg, color-mix(in srgb, var(--dzr-accent) 80%, #5eead4), color-mix(in srgb, var(--dzr-accent) 75%, #000));
+	--dzr-card: rgba(255, 255, 255, .16); --dzr-ink: #fff; --dzr-ink-2: rgba(255, 255, 255, .78); --dzr-line: rgba(255, 255, 255, .24); --dzr-gold: #ffd166;
+	--dzr-shadow: inset 0 0 0 1px rgba(255, 255, 255, .3), 0 12px 30px -16px rgba(0, 0, 0, .5);
+}
+.dzr.dzr--skin-glass.dzr--card-dark { --dzr-card: rgba(8, 12, 22, .32); }
+.dzr.dzr--skin-glass.dzr--card-plain { --dzr-card: rgba(255, 255, 255, .06); }
+.dzr--skin-glass .dzr-in { padding: 28px; border-radius: calc(var(--dzr-radius) + 8px); background: var(--dzr-glass); color: #fff; }
+.dzr--skin-glass .dzr-card, .dzr--skin-glass .dzr-nav-btn { -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); }
+.dzr.dzr--skin-glass .dzr-btn { background: #fff; color: color-mix(in srgb, var(--dzr-accent) 85%, #000); }
+.dzr.dzr--skin-glass .dzr-avatar--letter { background: rgba(255, 255, 255, .22); color: #fff; }
+.dzr--skin-glass .dzr-stars-off { color: rgba(255, 255, 255, .3); }
+.dzr.dzr--skin-glass .dzr-badge { background: var(--dzr-glass); color: #fff; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .55); }
+.dzr--skin-glass .dzr-badge-count { color: rgba(255, 255, 255, .8); }
+
+/* Night: a dark stage with a glow in the site's colour; stars that shine. */
+.dzr.dzr--skin-night {
+	--dzr-night: color-mix(in srgb, var(--dzr-accent) 16%, #0a0e16);
+	--dzr-card: rgba(255, 255, 255, .055); --dzr-ink: #eef2f8; --dzr-ink-2: #9ba7b9; --dzr-line: rgba(255, 255, 255, .1); --dzr-gold: #ffc93c;
+	--dzr-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07);
+}
+.dzr--skin-night .dzr-in { padding: 28px; border-radius: calc(var(--dzr-radius) + 8px); background: radial-gradient(70% 70% at 100% 0, color-mix(in srgb, var(--dzr-accent) 40%, transparent), transparent 70%), var(--dzr-night); color: #eef2f8; }
+.dzr--skin-night .dzr-stars-on { filter: drop-shadow(0 0 5px rgba(255, 201, 60, .5)); }
+.dzr--skin-night .dzr-stars-off { color: rgba(255, 255, 255, .16); }
+.dzr.dzr--skin-night .dzr-avatar--letter { background: hsl(var(--dzr-h, 210) 30% 26%); color: hsl(var(--dzr-h, 210) 70% 86%); }
+.dzr.dzr--skin-night:not([style*="--dzr-accent"]) .dzr-btn { background: #eef2f8; color: #0a0e16; }
+.dzr.dzr--skin-night .dzr-badge { background: var(--dzr-night); color: #eef2f8; box-shadow: 0 14px 30px -14px rgba(0, 0, 0, .6); }
+
+/* Polaroid: each review a small print with the reviewer's picture, slightly askew. */
+.dzr--skin-polaroid .dzr-card { gap: 10px; padding: 12px 12px 18px; border-radius: min(var(--dzr-radius), 5px); align-items: center; text-align: center; transform: rotate(-1.2deg); }
+.dzr--skin-polaroid .dzr-card:nth-child(even) { transform: rotate(1deg); }
+.dzr--skin-polaroid .dzr-card:nth-child(3n) { transform: rotate(-.4deg); }
+.dzr--skin-polaroid .dzr-author { order: 1; align-self: stretch; padding: 18px 10px 14px; border-radius: 3px; background: color-mix(in srgb, var(--dzr-accent) 9%, #f3efe7); }
+.dzr--skin-polaroid.dzr--card-dark .dzr-author { background: color-mix(in srgb, var(--dzr-accent) 14%, #232a38); }
+.dzr.dzr--skin-polaroid .dzr-author-link { flex-direction: column; gap: 8px; }
+.dzr.dzr--skin-polaroid .dzr-avatar { width: 72px; height: 72px; font-size: 30px; box-shadow: 0 0 0 4px #fff; }
+.dzr--skin-polaroid .dzr-who { align-items: center; }
+.dzr--skin-polaroid .dzr-author { position: relative; }
+.dzr.dzr--skin-polaroid .dzr-lang { position: absolute; top: 8px; right: 8px; }
+.dzr--skin-polaroid .dzr-author-name { font-family: var(--dzr-hand); font-size: 17px; font-weight: 400; white-space: normal; }
+.dzr--skin-polaroid .dzr-card > .dzr-stars { order: 2; }
+.dzr--skin-polaroid .dzr-text { order: 3; }
+.dzr.dzr--skin-polaroid .dzr-read { order: 4; align-self: center; }
+.dzr--skin-polaroid .dzr-tr { order: 5; }
+.dzr--skin-polaroid.dzr--carousel .dzr-track { padding: 14px 8px 24px; margin: -14px -8px -24px; }
+@container (min-width: 640px) {
+	.dzr--skin-polaroid.dzr--list .dzr-card { text-align: left; transform: none; }
+	.dzr--skin-polaroid.dzr--list .dzr-card > .dzr-stars { justify-self: start; }
+}
+.dzr.dzr--skin-polaroid .dzr-badge { padding: 12px 18px 16px; border-radius: 4px; transform: rotate(-2deg); }
+.dzr--skin-polaroid .dzr-badge-count { font-family: var(--dzr-hand); font-size: 14px; }
+
+/* Tinted: surfaces in a light shade of the site's colour, the rating set in it. */
+.dzr.dzr--skin-tinted { --dzr-card: color-mix(in srgb, var(--dzr-accent) 8%, #fff); --dzr-shadow: none; }
+.dzr.dzr--skin-tinted.dzr--card-dark { --dzr-card: color-mix(in srgb, var(--dzr-accent) 28%, #10151f); }
+.dzr--skin-tinted .dzr-head { padding: 18px 20px; border-radius: var(--dzr-radius); background: color-mix(in srgb, var(--dzr-accent) 13%, #fff); color: #1f2937; }
+.dzr--skin-tinted .dzr-num { color: var(--dzr-accent); }
+.dzr.dzr--skin-tinted .dzr-avatar { box-shadow: 0 0 0 2px var(--dzr-card), 0 0 0 4px color-mix(in srgb, var(--dzr-accent) 45%, transparent); }
+.dzr.dzr--skin-tinted .dzr-badge { background: color-mix(in srgb, var(--dzr-accent) 13%, #fff); color: #1f2937; }
+
+@media (prefers-reduced-motion: reduce) {
+	.dzr *, .dzr { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Two clicks for privacy: the box in place of the reviews until the visitor agrees. */
+.dzr-gate-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; padding: 20px; border-radius: var(--dzr-radius); background: var(--dzr-card); box-shadow: var(--dzr-shadow); color: var(--dzr-ink); }
+.dzr.dzr .dzr-gate-text { flex: 1 1 280px; margin: 0; font-size: 14px; }
+.dzr-gate-text b { display: block; margin-bottom: 4px; font-size: 15px; }
+.dzr-gate-text span { color: var(--dzr-ink-2); }
+.dzr-gate-do { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.dzr.dzr .dzr-gate-keep { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--dzr-ink-2); cursor: pointer; }
+.dzr.dzr .dzr-gate-keep input { width: 16px; height: 16px; margin: 0; accent-color: var(--dzr-accent); }

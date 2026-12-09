@@ -1,0 +1,273 @@
+/* The app page in the admin: WordPress's menu stays, everything else is ours (.dza resets the admin look). */
+
+#wpcontent:has(.dza) { padding-left: 0; }
+#wpbody-content:has(.dza) { padding-bottom: 40px; }
+body:has(.dza) { background: #f1f2f4; }
+.dza { padding: 24px 28px 40px; font-size: 14px; }
+.dza a { text-decoration: none; }
+.dza h1, .dza h2 { line-height: 1.25; }
+
+/* Head. */
+.dza-top { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.dza-tile { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 14px; background: var(--dz-accent); color: var(--dz-spark); box-shadow: var(--dz-knopf); }
+.dza-tile svg.dz-i { width: 24px; height: 24px; fill: currentColor; stroke: none; }
+.dza-title h1 { font-size: 22px !important; font-weight: 700 !important; }
+.dza-title p { font-size: 13px; color: var(--dz-ink-2); }
+.dza-new { margin-left: auto; }
+.dza-new svg.dz-i { color: var(--dz-spark); stroke-width: 2.2; }
+
+/* Tabs as pills in a white bar. */
+.dza-tabs { display: flex; align-items: center; gap: 4px; margin-bottom: 22px; padding: 6px; border-radius: var(--dz-r-l); background: #fff; box-shadow: var(--dz-hauch); }
+.dza-tabs a { display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border-radius: 10px; color: var(--dz-ink-2); font-size: 13px; font-weight: 600; }
+.dza-tabs a:hover { background: var(--dz-sunken); color: var(--dz-ink); }
+.dza-tabs a.is-on { background: var(--dz-accent-soft); color: var(--dz-accent); }
+.dza-tabs svg.dz-i { width: 16px; height: 16px; }
+.dza-sep { width: 1px; height: 20px; margin: 0 6px; background: rgba(15, 23, 42, .13); }
+
+/* Welcome. */
+.dza-welcome { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; margin-bottom: 22px; padding: 30px 32px; overflow: hidden; border-radius: var(--dz-r-xl); background: #fff; box-shadow: var(--dz-hauch); }
+.dza-welcome::before { content: ""; position: absolute; top: -120px; right: -80px; width: 420px; height: 420px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 150, 80, .2), transparent 70%); pointer-events: none; }
+.dza-welcome-text { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.dza-welcome h2 { max-width: 560px; font-size: 26px !important; font-weight: 700 !important; letter-spacing: -.01em; }
+.dza-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; }
+.dza-step { display: flex; flex-direction: column; gap: 6px; padding: 14px; border-radius: 14px; background: var(--dz-sunken); color: var(--dz-ink); transition: background .12s; }
+.dza-step:hover { background: var(--dz-sunken-2); color: var(--dz-ink); }
+.dza-step b { font-size: 13px; font-weight: 600; }
+.dza-step small { font-size: 12px; color: var(--dz-ink-2); }
+.dza-step-ic { position: relative; display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 10px; background: #fff; color: var(--dz-accent); box-shadow: var(--dz-hauch); }
+.dza-step-ic i { position: absolute; top: -5px; right: -5px; display: grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; background: var(--dz-accent); color: #fff; font-size: 10px; font-style: normal; font-weight: 700; }
+.dza-pros { display: flex; flex-direction: column; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.dza-pros li { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 13px; color: var(--dz-ink-2); }
+.dza-pros svg.dz-i { width: 16px; height: 16px; color: var(--dz-good); stroke-width: 2.2; }
+.dza-welcome-art { position: relative; align-self: center; pointer-events: none; }
+.dza-art-cards { padding: 18px; border-radius: 20px; background: linear-gradient(140deg, #f5f6f8, #eef1f6); }
+.dza-art-cards .dzr, .dza-art-badge .dzr { margin: 0; }
+.dza-art-cards .dzr.dzr .dzr-note, .dza-art-cards .dzr-links { display: none; }
+.dza-art-badge { position: absolute; left: -26px; bottom: -36px; transform: rotate(-2deg); }
+.dza-art-badge .dzr-badge { box-shadow: 0 18px 36px -14px rgba(15, 23, 42, .35), 0 0 0 1px rgba(15, 23, 42, .05) !important; }
+
+/* Cards. */
+.dza-card { margin-bottom: 22px; padding: 22px 24px 24px; border-radius: var(--dz-r-l); background: #fff; box-shadow: var(--dz-hauch); }
+.dza-card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; padding-bottom: 14px; box-shadow: 0 1px 0 rgba(15, 23, 42, .06); }
+.dza-card-head b { display: block; font-size: 16px; font-weight: 700; }
+.dza-card-head small { display: block; font-size: 12.5px; color: var(--dz-ink-2); }
+.dza-card-head .dz-state, .dza-card-head .dz-pill { margin-left: auto; }
+.dza-card-ic { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--dz-accent); color: #fff; }
+.dza-card-ic svg.dz-i { width: 17px; height: 17px; }
+
+/* Widgets. */
+.dza-widgets { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.dza-widget { display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: #fff; box-shadow: var(--dz-hauch); transition: box-shadow .12s; }
+.dza-widget:hover { box-shadow: var(--dz-tief); }
+.dza-widget-pic { position: relative; display: block; height: 150px; overflow: hidden; background: #f5f6f8; }
+.dza-widget-mini { position: absolute; top: 14px; left: 14px; width: 880px; transform: scale(.34); transform-origin: 0 0; pointer-events: none; }
+.dza-widget-mini--badge { width: 300px; top: 34px; left: 24px; transform: scale(.75); }
+.dza-widget-mini--list { transform: scale(.4); width: 760px; }
+.dza-widget-mini .dzr { margin: 0; }
+.dza-widget-pic:not(.is-empty)::after { content: ""; position: absolute; inset: auto 0 0; height: 40px; background: linear-gradient(transparent, #f5f6f8); }
+.dza-widget-motif { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; height: 100%; padding: 0 20px; color: var(--dz-ink); text-align: center; }
+.dza-widget-motif svg.dz-i { width: 26px; height: 26px; color: #f5b301; fill: currentColor; stroke: none; }
+.dza-widget-motif b { font-size: 14px; }
+.dza-widget-motif small { font-size: 12px; color: var(--dz-ink-2); }
+.dza-widget-cover { position: absolute; z-index: 3; inset: 0; }
+.dza-widget-format { position: absolute; z-index: 2; top: 10px; left: 10px; background: #fff; box-shadow: var(--dz-hauch); }
+.dza-widget-body { flex: 1; padding: 14px 16px 6px; }
+.dza-widget-name { display: block; color: var(--dz-ink); font-size: 15px; font-weight: 700; }
+.dza-widget-name:hover { color: var(--dz-ink); text-decoration: underline; text-underline-offset: 3px; }
+.dza-facts { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 6px; font-size: 12.5px; color: var(--dz-ink-2); }
+.dza-facts span { display: inline-flex; align-items: center; gap: 5px; }
+.dza-facts svg.dz-i { width: 14px; height: 14px; color: var(--dz-ink-3); }
+.dza-facts .is-warn, .dza-facts .is-warn svg.dz-i { color: var(--dz-warn); }
+.dza-widget-do { display: flex; align-items: center; gap: 6px; padding: 10px 12px 12px 16px; }
+.dza-widget-do .dz-btn--icon { margin-left: auto; color: var(--dz-ink-2); }
+.dza-ask { position: absolute; z-index: 50; width: 280px; padding: 16px; border-radius: var(--dz-r-l); background: #fff; box-shadow: var(--dz-schwebe); }
+.dza-ask b { display: block; margin-bottom: 4px; font-size: 14px; }
+.dza-ask p { font-size: 12.5px; color: var(--dz-ink-2); }
+.dza-ask div { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+.dza-ask .is-danger { background: var(--dz-bad); color: #fff; box-shadow: none; }
+
+/* Settings. */
+.dza-settings { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; align-items: start; }
+.dza-card--wide { grid-column: 1 / -1; }
+.dza-guide { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0 0 22px; padding: 0; list-style: none; counter-reset: none; }
+.dza-guide-step { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 14px; border-radius: 14px; background: var(--dz-sunken); }
+.dza-guide-step b { display: block; font-size: 13px; font-weight: 600; }
+.dza-guide-step small { display: block; margin-top: 2px; font-size: 12px; color: var(--dz-ink-2); }
+.dza-guide-step a { display: inline-flex; align-items: center; gap: 5px; margin-top: 8px; color: var(--dz-accent); font-size: 12.5px; font-weight: 600; }
+.dza-guide-step a:hover { color: var(--dz-accent); text-decoration: underline; text-underline-offset: 3px; }
+.dza-guide-step a svg.dz-i { width: 13px; height: 13px; }
+.dza-key { max-width: 720px; }
+.dza-key .dz-sub { margin-top: 0; }
+.dza-key-row { display: flex; gap: 10px; }
+.dza-key-row .dz-field { flex: 1; }
+.dza-key-row .dz-input { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
+.dza-key-msg:not(:empty) { margin-top: 12px; }
+.dza-key-foot { display: flex; align-items: center; gap: 6px; margin-top: 10px; }
+.dza-key-foot small { flex: 1; font-size: 12px; color: var(--dz-ink-3); }
+.dza-modes { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.dza-mode { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 16px; border: 0; border-radius: 14px; background: #fff; box-shadow: var(--dz-hauch); text-align: left; cursor: pointer; transition: box-shadow .12s; }
+.dza-mode:hover { box-shadow: var(--dz-tief); }
+.dza-mode[aria-checked="true"] { box-shadow: inset 0 0 0 2px var(--dz-ink); }
+.dza-mode[aria-checked="true"]::after { content: ""; position: absolute; top: 12px; right: 12px; width: 20px; height: 20px; border-radius: 50%; background: var(--dz-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 12px no-repeat; }
+.dza-mode b { font-size: 13.5px; font-weight: 700; }
+.dza-mode small { font-size: 12px; line-height: 1.45; color: var(--dz-ink-2); }
+.dza-mode-ic { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; background: var(--dz-sunken); color: var(--dz-ink-2); }
+.dza-mode[aria-checked="true"] .dza-mode-ic { background: var(--dz-accent); color: #fff; }
+.dza-modes-note { margin-top: 12px !important; font-size: 12.5px; color: var(--dz-ink-2); }
+.dza-calc { margin-top: 22px; }
+.dza-calc-row { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--dz-ink-2); }
+.dza-calc-row .dz-input { width: 120px; }
+.dza-calc-out { margin-top: 10px !important; font-size: 13px; }
+.dza-calc-out b { font-weight: 700; }
+
+@media (max-width: 1200px) {
+	.dza-guide { grid-template-columns: 1fr 1fr; }
+	.dza-settings { grid-template-columns: 1fr; }
+}
+@media (max-width: 960px) {
+	.dza-welcome { grid-template-columns: 1fr; }
+	.dza-welcome-art { display: none; }
+	.dza-steps { grid-template-columns: 1fr; }
+	.dza-modes { grid-template-columns: 1fr; }
+}
+@media (max-width: 782px) {
+	.dza { padding: 16px; }
+	.dza-guide { grid-template-columns: 1fr; }
+	.dza-key-row { flex-direction: column; }
+}
+
+/* Slim head that slides in once the tabs are out of view: a wrapper without height, so nothing jumps. */
+.dza-sticky-wrap { position: sticky; top: var(--wp-admin--admin-bar--height, 32px); z-index: 60; height: 0; margin: 0 -2px; }
+.dza-sticky { position: absolute; top: 0; left: 0; right: 0; display: flex; align-items: center; gap: 12px; padding: 8px 12px; border-radius: 0 0 var(--dz-r-l) var(--dz-r-l); background: color-mix(in srgb, #fff 97%, transparent); -webkit-backdrop-filter: blur(14px) saturate(1.3); backdrop-filter: blur(14px) saturate(1.3); box-shadow: 0 10px 30px -18px rgba(15, 23, 42, .45), 0 1px 0 rgba(15, 23, 42, .06); opacity: 0; pointer-events: none; transform: translateY(-10px); transition: opacity .2s, transform .25s var(--dz-ease); }
+.dza-sticky.is-on { opacity: 1; pointer-events: auto; transform: none; }
+.dza-sticky .dza-tile { width: 30px; height: 30px; border-radius: 9px; }
+.dza-sticky .dza-tile svg.dz-i { width: 16px; height: 16px; }
+.dza-sticky > strong { font-size: 14px; white-space: nowrap; }
+.dza-sticky .dza-tabs { flex: 1; min-width: 0; margin: 0 0 0 6px; padding: 0; background: none; box-shadow: none; }
+.dza-sticky .dza-tabs a { height: 32px; }
+.dza-sticky .dza-new { margin-left: 0; height: 34px; }
+@media (max-width: 782px) { .dza-sticky-wrap { display: none; } }
+
+/* Four numbers, each with a line that explains it. */
+.dza-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 22px; }
+.dza-stat { display: flex; align-items: flex-start; gap: 14px; padding: 18px; border-radius: var(--dz-r-l); background: #fff; box-shadow: var(--dz-hauch); color: var(--dz-ink); transition: box-shadow .12s, transform .12s; }
+.dza-stat:hover, .dza-stat:focus { color: var(--dz-ink); box-shadow: var(--dz-tief); transform: translateY(-1px); }
+.dza-stat-ic { display: grid; place-items: center; flex: none; width: 42px; height: 42px; border-radius: 12px; background: var(--dz-accent-soft); color: var(--dz-accent); }
+.dza-stat-text { display: flex; flex-direction: column; min-width: 0; }
+.dza-stat-text b { font-size: 24px; font-weight: 700; line-height: 1.15; }
+.dza-stat-text strong { font-size: 13px; font-weight: 600; }
+.dza-stat-text small { margin-top: 2px; font-size: 12px; color: var(--dz-ink-2); }
+
+/* "Recently edited" and "Needs attention". */
+.dza-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: start; }
+.dza-card-more { margin-left: auto; font-size: 12.5px; font-weight: 600; color: var(--dz-accent); }
+.dza-card-more:hover { color: var(--dz-accent); text-decoration: underline; text-underline-offset: 3px; }
+.dza-recent, .dza-attn { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.dza-recent li, .dza-attn li { margin: 0; }
+.dza-recent a { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 12px; color: var(--dz-ink); transition: background .12s; }
+.dza-recent a:hover, .dza-recent a:focus { background: var(--dz-sunken); color: var(--dz-ink); }
+.dza-recent-ic { display: grid; place-items: center; flex: none; width: 46px; height: 38px; border-radius: 10px; background: var(--dz-sunken-2); color: var(--dz-ink-2); }
+.dza-recent-ic--glass { background: linear-gradient(135deg, #5d7b85, #1d2a33); color: #fff; }
+.dza-recent-ic--night { background: #0f141c; color: #ffc93c; }
+.dza-recent-ic--tinted { background: #e8edf4; color: var(--dz-accent); }
+.dza-recent-ic--polaroid { background: #f3efe7; }
+.dza-recent-text { display: flex; flex: 1; flex-direction: column; min-width: 0; }
+.dza-recent-text strong { overflow: hidden; font-size: 13.5px; text-overflow: ellipsis; white-space: nowrap; }
+.dza-recent-text span { overflow: hidden; font-size: 12px; color: var(--dz-ink-2); text-overflow: ellipsis; white-space: nowrap; }
+.dza-recent-when { flex: none; font-size: 12px; color: var(--dz-ink-3); }
+.dza-recent a > svg.dz-i { width: 15px; height: 15px; color: var(--dz-ink-3); }
+.dza-attn { gap: 8px; }
+.dza-attn li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--dz-sunken); font-size: 13px; }
+.dza-attn li > span:nth-child(2) { flex: 1; }
+.dza-attn-ic { display: grid; place-items: center; flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--dz-accent-soft); color: var(--dz-accent); }
+.dza-attn-ic svg.dz-i { width: 16px; height: 16px; }
+.dza-attn li.is-warn { background: color-mix(in srgb, var(--dz-warn) 12%, #fff); }
+.dza-attn li.is-warn .dza-attn-ic { background: #fff; color: var(--dz-warn); }
+.dza-attn-ok { display: flex; align-items: center; gap: 10px; margin: 0 !important; padding: 12px; border-radius: 12px; background: color-mix(in srgb, var(--dz-good) 12%, #fff); color: #14633a; font-size: 13px; font-weight: 600; }
+.dza-attn-ok .dza-attn-ic { background: #fff; color: var(--dz-good); }
+
+/* Help. */
+.dza-help { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22px; align-items: start; }
+.dza-help > .dza-card:first-child { grid-column: 1 / -1; }
+.dza-guide--help { margin-bottom: 0; }
+.dza-faq details { padding: 12px 14px; border-radius: 12px; background: var(--dz-sunken); }
+.dza-faq details + details { margin-top: 8px; }
+.dza-faq summary { font-size: 13.5px; font-weight: 600; cursor: pointer; }
+.dza-faq p { margin-top: 8px !important; font-size: 13px; color: var(--dz-ink-2); }
+.dza-help-text { margin-bottom: 14px !important; font-size: 13px; color: var(--dz-ink-2); }
+
+/* Settings: the site on the left, moving and your own settings on the right. */
+.dza-col { min-width: 0; }
+.dza-settings.is-own { grid-template-columns: minmax(0, 560px); }
+.dza-move { display: flex; flex-wrap: wrap; gap: 10px; }
+.dza-move label.dz-btn { cursor: pointer; }
+.dza-import { margin-top: 14px; padding: 14px; border-radius: 14px; background: var(--dz-sunken); font-size: 13px; }
+.dza-import[hidden] { display: none; }
+.dza-import ul { margin: 8px 0; padding: 0 0 0 18px; }
+.dza-import li { margin: 2px 0; }
+.dza-import small { color: var(--dz-ink-2); }
+.dza-import p { margin-top: 6px !important; color: var(--dz-ink-2); }
+.dza-import-do { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; }
+
+/* Deleting: the question at the button, "Undo" in the toast. */
+.dza-ask { width: 300px; }
+.dza-ask-never { margin-top: 10px; }
+.dza-toast-do { margin-left: 6px; padding: 4px 10px; border: 0; border-radius: 8px; background: rgba(255, 255, 255, .14); color: #ffb27a; font: inherit; font-weight: 700; cursor: pointer; }
+.dza-toast-do:hover { background: rgba(255, 255, 255, .22); }
+.dza-widget.is-back { animation: dza-flash 1.2s var(--dz-ease); }
+@keyframes dza-flash { 0% { box-shadow: 0 0 0 3px var(--dz-on), var(--dz-hauch); } 100% { box-shadow: var(--dz-hauch); } }
+
+@media (max-width: 1200px) {
+	.dza-stats { grid-template-columns: 1fr 1fr; }
+	.dza-pair, .dza-help { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) { .dza-stats { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .dza-sticky, .dza-stat { transition: none; } .dza-widget.is-back { animation: none; } }
+
+/* All reviews: search and chips on top, one row per review, widgets as chips to hide it. */
+.dza-lib .dza-card-head .dz-pill { margin-left: auto; }
+.dza-lib-tools { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+.dza-lib-search { max-width: 520px; }
+.dza-lib-filters { display: flex; flex-wrap: wrap; gap: 10px 20px; }
+.dza-lib-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dza-lib-label { margin-right: 2px; font-size: 12px; font-weight: 600; color: var(--dz-ink-3); }
+.dza-lib .dz-chip i { padding: 1px 6px; border-radius: 999px; background: var(--dz-sunken); color: var(--dz-ink-2); font-size: 11px; font-style: normal; }
+.dza-lib .dz-chip[aria-pressed="true"] i { background: rgba(255, 255, 255, .18); color: #fff; }
+.dza-lib .dz-chip svg.dz-i { width: 14px; height: 14px; }
+.dza-lib-list { display: flex; flex-direction: column; gap: 8px; }
+.dza-lib-row { display: grid; grid-template-columns: 220px minmax(0, 1fr) minmax(200px, 320px); gap: 16px; align-items: start; padding: 14px 16px; border-radius: 14px; background: var(--dz-sunken); transition: opacity .15s, background .15s; }
+.dza-lib-row:hover { background: var(--dz-sunken-2); }
+.dza-lib-row.is-hidden { opacity: .55; }
+.dza-lib-row.is-hidden:hover { opacity: .85; }
+.dza-lib-who { display: flex; gap: 10px; align-items: center; min-width: 0; }
+.dza-lib-who b { display: block; overflow: hidden; font-size: 13.5px; text-overflow: ellipsis; white-space: nowrap; }
+.dza-lib-who .dza-lib-sub { display: block; font-size: 12px; color: var(--dz-ink-2); }
+.dza-lib-stars { white-space: nowrap; letter-spacing: 1px; }
+.dza-lib-av { flex: none; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.dza-lib-av.is-letter { display: grid; place-items: center; background: #e7e1f5; color: #3b2a6b; font-weight: 700; }
+.dza-lib-stars span { color: rgba(15, 23, 42, .18); }
+.dza-lib-stars span.is-on { color: #f5b301; }
+.dza-lib-text { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 13.5px; line-height: 1.5; }
+.dza-lib-text.is-open { display: block; }
+.dza-lib-facts { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 6px; font-size: 12px; color: var(--dz-ink-2); }
+.dza-lib-facts span { display: inline-flex; align-items: center; gap: 4px; }
+.dza-lib-facts svg.dz-i { width: 13px; height: 13px; color: var(--dz-ink-3); }
+.dza-lib-more { padding: 0; border: 0; background: none; color: var(--dz-accent); font: inherit; font-weight: 600; cursor: pointer; }
+.dza-lib-hide { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dza-lib-w[aria-pressed="true"] { background: #fff4e0; color: #92400e; box-shadow: none; }
+.dza-lib-why { display: flex; gap: 8px; align-items: flex-start; margin-top: 16px !important; font-size: 12px; color: var(--dz-ink-2); }
+.dza-lib-why svg.dz-i { width: 15px; height: 15px; flex: none; color: var(--dz-ink-3); }
+@media (max-width: 1100px) { .dza-lib-row { grid-template-columns: 1fr; gap: 8px; } }
+.dza-art-cards .dzr-sum { display: none; }
+.dza-stat.is-busy { opacity: .6; cursor: progress; }
+.dza-stat.is-busy .dza-stat-ic svg { animation: dza-spin 1s linear infinite; }
+@keyframes dza-spin { to { transform: rotate(360deg); } }
+
+/* Get more reviews: QR code next to the link. */
+.dza-collect { display: grid; gap: 14px; }
+.dza-collect-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px; padding: 14px; border-radius: var(--dz-r-m); background: var(--dz-sunken); }
+.dza-collect-qr { flex: none; width: 112px; height: 112px; border-radius: 8px; overflow: hidden; background: #fff; }
+.dza-collect-qr svg { display: block; width: 100%; height: 100%; }
+.dza-collect-text { flex: 1 1 260px; display: grid; gap: 8px; min-width: 0; }
+.dza-collect-text .dz-input { font-size: 12.5px; }
+.dza-collect-do { display: flex; flex-wrap: wrap; gap: 8px; }

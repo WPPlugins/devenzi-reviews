@@ -1,0 +1,1927 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Devenzi Reviews\n"
+"Language: de_DE_formal\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: devenzi-reviews\n"
+
+#: assets/js/admin.js includes/class-devenzi-reviews-admin.php
+msgid "Connected"
+msgstr "Verbunden"
+
+#: assets/js/admin.js includes/class-devenzi-reviews-admin.php
+msgid "Not connected yet"
+msgstr "Noch nicht verbunden"
+
+#: assets/js/admin.js
+msgid "No key yet"
+msgstr "Noch kein Schlüssel"
+
+#: assets/js/admin.js
+msgid "Paste the key from step 4 into the field."
+msgstr "Fügen Sie den Schlüssel aus Schritt 4 in das Feld ein."
+
+#: assets/js/admin.js includes/class-devenzi-reviews-admin.php
+msgid "Saved: %s – paste a new one to replace it"
+msgstr "Gespeichert: %s – fügen Sie einen neuen ein, um ihn zu ersetzen"
+
+#: assets/js/admin.js
+msgid "Google answers – the key works"
+msgstr "Google antwortet – der Schlüssel funktioniert"
+
+#: assets/js/admin.js
+msgid "You can now search for your business in the studio."
+msgstr "Sie können jetzt im Studio nach Ihrem Geschäft suchen."
+
+#: assets/js/admin.js
+msgid "This key does not look right"
+msgstr "Dieser Schlüssel sieht nicht richtig aus"
+
+#: assets/js/admin.js
+msgid "Google did not accept the key"
+msgstr "Google hat den Schlüssel nicht angenommen"
+
+#: assets/js/admin.js assets/js/studio.js
+msgid "Google could not be reached."
+msgstr "Google war nicht erreichbar."
+
+#: assets/js/admin.js
+msgid "Nothing to do."
+msgstr "Nichts zu tun."
+
+#: assets/js/admin.js
+msgid "The saved key does not work"
+msgstr "Der gespeicherte Schlüssel funktioniert nicht"
+
+#: assets/js/admin.js
+msgid "Key removed"
+msgstr "Schlüssel entfernt"
+
+#: assets/js/admin.js
+msgid "Reviews now come live from Google – nothing is kept"
+msgstr "Bewertungen kommen jetzt live von Google – nichts wird gespeichert"
+
+#: assets/js/admin.js
+msgid "Reviews are now fetched once a day"
+msgstr "Bewertungen werden jetzt einmal am Tag abgerufen"
+
+#: assets/js/admin.js
+msgid "Live: about %1$s a month (%2$s fetches over the free 1,000). Once a day: free."
+msgstr "Live: etwa %1$s im Monat (%2$s Abrufe über den 1.000 kostenlosen). Einmal am Tag: kostenlos."
+
+#: assets/js/admin.js
+msgid "Live: free"
+msgstr "Live: kostenlos"
+
+#: assets/js/admin.js
+msgid "– within the 1,000 free fetches a month. Each extra language counts once more."
+msgstr "– innerhalb der 1.000 kostenlosen Abrufe im Monat. Jede weitere Sprache zählt noch einmal."
+
+#: assets/js/admin.js
+msgid "Widgets are deleted with the plugin"
+msgstr "Widgets werden mit dem Plugin gelöscht"
+
+#: assets/js/admin.js
+msgid "Widgets stay when the plugin is deleted"
+msgstr "Widgets bleiben, wenn das Plugin gelöscht wird"
+
+#: assets/js/admin.js
+msgid "Updated %1$d places – Google did not answer for %2$d, the last reviews stay."
+msgstr "Aktualisiert: %1$d Orte – für %2$d kam keine Antwort von Google, die letzten Bewertungen bleiben."
+
+#: assets/js/admin.js
+msgid "just now"
+msgstr "gerade eben"
+
+#: assets/js/admin.js
+msgid "Link copied"
+msgstr "Link kopiert"
+
+#: assets/js/admin.js
+msgid "Allow pop-ups for this page to print the card."
+msgstr "Erlauben Sie Pop-ups für diese Seite, um die Karte zu drucken."
+
+#: assets/js/admin.js
+msgid "How was it?"
+msgstr "Wie war's bei uns?"
+
+#: assets/js/admin.js
+msgid "Tell others – leave us a review on Google."
+msgstr "Erzählen Sie es weiter – mit einer Bewertung auf Google."
+
+#: assets/js/admin.js
+msgid "Scan the code with your phone camera."
+msgstr "Scannen Sie den Code mit der Kamera Ihres Handys."
+
+#: assets/js/admin.js
+msgid "Visitors now see the reviews after a click"
+msgstr "Besucher sehen die Bewertungen jetzt nach einem Klick"
+
+#: assets/js/admin.js
+msgid "The reviews show at once again"
+msgstr "Die Bewertungen erscheinen wieder sofort"
+
+#: assets/js/admin.js
+msgid "\"%s\" moved to the trash"
+msgstr "„%s“ in den Papierkorb verschoben"
+
+#: assets/js/admin.js includes/class-devenzi-reviews-admin.php includes/class-devenzi-reviews-rest.php
+msgid "(no name)"
+msgstr "(ohne Namen)"
+
+#: assets/js/admin.js
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: assets/js/admin.js
+msgid "Back again"
+msgstr "Wieder da"
+
+#: assets/js/admin.js
+msgid "That did not work – please try again."
+msgstr "Das hat nicht geklappt – bitte versuchen Sie es noch einmal."
+
+#: assets/js/admin.js
+msgid "Delete \"%s\"?"
+msgstr "„%s“ löschen?"
+
+#: assets/js/admin.js
+msgid "Pages that show it show nothing there any more. It stays in the trash for 30 days."
+msgstr "Seiten, die es zeigen, zeigen dort dann nichts mehr. Es bleibt 30 Tage im Papierkorb."
+
+#: assets/js/admin.js
+msgid "Don't ask again"
+msgstr "Nicht mehr fragen"
+
+#: assets/js/admin.js
+msgid "Keep"
+msgstr "Behalten"
+
+#: assets/js/admin.js includes/class-devenzi-reviews-admin.php
+msgid "Delete"
+msgstr "Löschen"
+
+#: assets/js/admin.js
+msgid "You will be asked before deleting"
+msgstr "Sie werden vor dem Löschen gefragt"
+
+#: assets/js/admin.js
+msgid "Widgets go straight to the trash"
+msgstr "Widgets kommen direkt in den Papierkorb"
+
+#: assets/js/admin.js
+msgid "This file does not fit"
+msgstr "Diese Datei passt nicht"
+
+#: assets/js/admin.js
+msgid "Choose a file saved here with \"Save as a file\"."
+msgstr "Wählen Sie eine Datei, die mit „Als Datei sichern“ gespeichert wurde."
+
+#: assets/js/admin.js
+msgid "Once a day"
+msgstr "Einmal am Tag"
+
+#: assets/js/admin.js
+msgid "Live with every page view"
+msgstr "Live bei jedem Seitenaufruf"
+
+#: assets/js/admin.js
+msgid "and %d more"
+msgstr "und %d weitere"
+
+#: assets/js/admin.js
+msgid "They are added next to your widgets – nothing here is replaced. They get new numbers, so place them on the pages of this site again."
+msgstr "Sie kommen zu Ihren Widgets dazu – hier wird nichts ersetzt. Sie bekommen neue Nummern, binden Sie sie also auf den Seiten dieser Website neu ein."
+
+#: assets/js/admin.js
+msgid "Keeping reviews current becomes: %s"
+msgstr "Bewertungen aktuell halten wird: %s"
+
+#: assets/js/admin.js
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: assets/js/admin.js
+msgid "Import"
+msgstr "Importieren"
+
+#: assets/js/admin.js
+msgid "You find them in the overview."
+msgstr "Sie finden sie in der Übersicht."
+
+#: assets/js/admin.js
+msgid "The import did not work"
+msgstr "Der Import hat nicht geklappt"
+
+#: assets/js/admin.js
+msgid "Updated – %d place fetched anew."
+msgid_plural "Updated – %d places fetched anew."
+msgstr[0] "Aktualisiert – %d Ort neu abgerufen."
+msgstr[1] "Aktualisiert – %d Orte neu abgerufen."
+
+#: assets/js/admin.js
+msgid "%d widget saved in the file"
+msgid_plural "%d widgets saved in the file"
+msgstr[0] "%d Widget in der Datei gesichert"
+msgstr[1] "%d Widgets in der Datei gesichert"
+
+#: assets/js/admin.js
+msgid "%d widget comes in"
+msgid_plural "%d widgets come in"
+msgstr[0] "%d Widget kommt dazu"
+msgstr[1] "%d Widgets kommen dazu"
+
+#: assets/js/admin.js
+msgid "%d widget imported"
+msgid_plural "%d widgets imported"
+msgstr[0] "%d Widget importiert"
+msgstr[1] "%d Widgets importiert"
+
+#: assets/js/library.js includes/class-devenzi-reviews-render.php
+msgid "%s out of 5 stars"
+msgstr "%s von 5 Sternen"
+
+#: assets/js/library.js assets/js/studio.js
+msgid "Stars"
+msgstr "Sterne"
+
+#: assets/js/library.js
+msgid "Language"
+msgstr "Sprache"
+
+#: assets/js/library.js
+msgid "Place"
+msgstr "Ort"
+
+#: assets/js/library.js blocks/reviews/index.js includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Widget"
+msgstr "Widget"
+
+#: assets/js/library.js
+msgid "Only hidden ones"
+msgstr "Nur ausgeblendete"
+
+#: assets/js/library.js assets/js/studio.js includes/class-devenzi-reviews-render.php
+msgid "Google user"
+msgstr "Google-Nutzer"
+
+#: assets/js/library.js
+msgid "translated by Google"
+msgstr "von Google übersetzt"
+
+#: assets/js/library.js assets/js/reviews.js
+msgid "Show less"
+msgstr "Weniger anzeigen"
+
+#: assets/js/library.js assets/js/reviews.js
+msgid "Read more"
+msgstr "Weiterlesen"
+
+#: assets/js/library.js
+msgid "Hidden in"
+msgstr "Ausgeblendet in"
+
+#: assets/js/library.js
+msgid "Hidden in this widget – click to show again"
+msgstr "In diesem Widget ausgeblendet – Klick zeigt sie wieder"
+
+#: assets/js/library.js
+msgid "Shown in this widget – click to hide"
+msgstr "In diesem Widget sichtbar – Klick blendet sie aus"
+
+#: assets/js/library.js
+msgid "+%d more"
+msgstr "+%d weitere"
+
+#: assets/js/library.js
+msgid "No reviews yet"
+msgstr "Noch keine Bewertungen"
+
+#: assets/js/library.js
+msgid "Make a widget in the studio – its reviews appear here."
+msgstr "Legen Sie im Studio ein Widget an – seine Bewertungen erscheinen hier."
+
+#: assets/js/library.js includes/class-devenzi-reviews-admin.php
+msgid "Open the studio"
+msgstr "Studio öffnen"
+
+#: assets/js/library.js
+msgid "Nothing matches"
+msgstr "Nichts passt"
+
+#: assets/js/library.js
+msgid "Loosen a filter or the search."
+msgstr "Lockern Sie einen Filter oder die Suche."
+
+#: assets/js/library.js
+msgid "Reviews come live from Google here"
+msgstr "Bewertungen kommen hier live von Google"
+
+#: assets/js/library.js
+msgid "Load the reviews"
+msgstr "Bewertungen laden"
+
+#: assets/js/library.js
+msgid "The list could not be loaded"
+msgstr "Die Liste ließ sich nicht laden"
+
+#: assets/js/library.js
+msgid "Hidden in \"%s\" – the widget now says that you selected"
+msgstr "In „%s“ ausgeblendet – das Widget sagt jetzt, dass Sie ausgewählt haben"
+
+#: assets/js/library.js
+msgid "Shown again in \"%s\""
+msgstr "In „%s“ wieder sichtbar"
+
+#: assets/js/library.js assets/js/studio.js includes/class-devenzi-reviews-render.php
+msgid "%s review"
+msgid_plural "%s reviews"
+msgstr[0] "%s Bewertung"
+msgstr[1] "%s Bewertungen"
+
+#: assets/js/library.js
+msgid "%s hidden"
+msgid_plural "%s hidden"
+msgstr[0] "%s ausgeblendet"
+msgstr[1] "%s ausgeblendet"
+
+#: assets/js/library.js
+msgid "Nothing is kept in \"live\" mode, so the list asks Google now – %d request."
+msgid_plural "Nothing is kept in \"live\" mode, so the list asks Google now – %d requests."
+msgstr[0] "Im Modus „Live“ wird nichts gespeichert, deshalb fragt die Liste jetzt bei Google – %d Abruf."
+msgstr[1] "Im Modus „Live“ wird nichts gespeichert, deshalb fragt die Liste jetzt bei Google – %d Abrufe."
+
+#: assets/js/reviews.js
+msgid "Play"
+msgstr "Abspielen"
+
+#: assets/js/reviews.js includes/class-devenzi-reviews-render.php
+msgid "Pause"
+msgstr "Pause"
+
+#: assets/js/studio.js
+msgid "Back to the overview"
+msgstr "Zurück zur Übersicht"
+
+#: assets/js/studio.js
+msgid "Name of the widget"
+msgstr "Name des Widgets"
+
+#: assets/js/studio.js
+msgid "All changes saved"
+msgstr "Alle Änderungen gespeichert"
+
+#: assets/js/studio.js
+msgid "Not saved yet"
+msgstr "Noch nicht gespeichert"
+
+#: assets/js/studio.js
+msgid "Preview width"
+msgstr "Breite der Vorschau"
+
+#: assets/js/studio.js
+msgid "Desktop"
+msgstr "Desktop"
+
+#: assets/js/studio.js
+msgid "Phone"
+msgstr "Handy"
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Embed"
+msgstr "Einbinden"
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: assets/js/studio.js
+msgid "Your reviews widget"
+msgstr "Ihr Bewertungs-Widget"
+
+#: assets/js/studio.js
+msgid "Every change shows on the left at once"
+msgstr "Jede Änderung zeigt sich sofort links"
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Business"
+msgstr "Geschäft"
+
+#: assets/js/studio.js
+msgid "Layout"
+msgstr "Layout"
+
+#: assets/js/studio.js
+msgid "Style"
+msgstr "Stil"
+
+#: assets/js/studio.js
+msgid "Content"
+msgstr "Inhalt"
+
+#: assets/js/studio.js
+msgid "Your business"
+msgstr "Ihr Geschäft"
+
+#: assets/js/studio.js
+msgid "Whose Google reviews appear"
+msgstr "Wessen Google-Bewertungen erscheinen"
+
+#: assets/js/studio.js includes/sources/class-devenzi-reviews-source-demo.php
+msgid "Sample reviews"
+msgstr "Beispielbewertungen"
+
+#: assets/js/studio.js includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google"
+msgstr "Google"
+
+#: assets/js/studio.js
+msgid "Fetched from Google %s"
+msgstr "Von Google abgerufen %s"
+
+#: assets/js/studio.js
+msgid "Open the Google settings"
+msgstr "Google-Einstellungen öffnen"
+
+#: assets/js/studio.js
+msgid "Google did not deliver"
+msgstr "Google hat nichts geliefert"
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Find your business"
+msgstr "Finden Sie Ihr Geschäft"
+
+#: assets/js/studio.js
+msgid "Name and town, e.g. Café Lindenblatt Berlin"
+msgstr "Name und Ort, z. B. Café Lindenblatt Berlin"
+
+#: assets/js/studio.js
+msgid "Real reviews need a Google key"
+msgstr "Echte Bewertungen brauchen einen Google-Schlüssel"
+
+#: assets/js/studio.js
+msgid "Google gives its reviews to your own API key. Setting it up takes about five minutes; the first 1,000 fetches a month are free."
+msgstr "Google gibt seine Bewertungen an Ihren eigenen API-Schlüssel heraus. Die Einrichtung dauert etwa fünf Minuten; die ersten 1.000 Abrufe im Monat sind kostenlos."
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Connect Google"
+msgstr "Google verbinden"
+
+#: assets/js/studio.js
+msgid "Try it with samples"
+msgstr "Mit Beispielen ausprobieren"
+
+#: assets/js/studio.js
+msgid "Languages"
+msgstr "Sprachen"
+
+#: assets/js/studio.js
+msgid "Google sends up to 5 reviews written in each language"
+msgstr "Google schickt je Sprache bis zu 5 Bewertungen, die in ihr geschrieben wurden"
+
+#: assets/js/studio.js
+msgid "Looking for reviews in %d languages …"
+msgstr "Suche Bewertungen in %d Sprachen …"
+
+#: assets/js/studio.js
+msgid "Find the languages again (%d fetches)"
+msgstr "Sprachen neu suchen (%d Abrufe)"
+
+#: assets/js/studio.js
+msgid "Find the languages again"
+msgstr "Sprachen neu suchen"
+
+#: assets/js/studio.js
+msgid "Reviews in other languages"
+msgstr "Bewertungen in anderen Sprachen"
+
+#: assets/js/studio.js
+msgid "All languages"
+msgstr "Alle Sprachen"
+
+#: assets/js/studio.js
+msgid "Page language only"
+msgstr "Nur Sprache der Seite"
+
+#: assets/js/studio.js
+msgid "%s is not switched on"
+msgstr "%s ist nicht angehakt"
+
+#: assets/js/studio.js
+msgid "Your site is in %s. Until that language is on, the widget shows all languages."
+msgstr "Ihre Website ist auf %s. Bis diese Sprache angehakt ist, zeigt das Widget alle Sprachen."
+
+#: assets/js/studio.js blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Carousel"
+msgstr "Karussell"
+
+#: assets/js/studio.js
+msgid "One row to browse"
+msgstr "Eine Reihe zum Durchblättern"
+
+#: assets/js/studio.js blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Grid"
+msgstr "Raster"
+
+#: assets/js/studio.js
+msgid "All at a glance"
+msgstr "Alle auf einen Blick"
+
+#: assets/js/studio.js blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "List"
+msgstr "Liste"
+
+#: assets/js/studio.js
+msgid "One below the other, room for text"
+msgstr "Untereinander, mit Platz für Text"
+
+#: assets/js/studio.js blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Badge"
+msgstr "Badge"
+
+#: assets/js/studio.js
+msgid "The rating, small"
+msgstr "Die Note, klein"
+
+#: assets/js/studio.js
+msgid "How the reviews sit on your page"
+msgstr "Wie die Bewertungen auf Ihrer Seite stehen"
+
+#: assets/js/studio.js
+msgid "Where the badge sits"
+msgstr "Wo das Badge sitzt"
+
+#: assets/js/studio.js
+msgid "In the content"
+msgstr "Im Inhalt"
+
+#: assets/js/studio.js
+msgid "Bottom left"
+msgstr "Unten links"
+
+#: assets/js/studio.js
+msgid "Bottom right"
+msgstr "Unten rechts"
+
+#: assets/js/studio.js
+msgid "Movement"
+msgstr "Bewegung"
+
+#: assets/js/studio.js
+msgid "Move on by itself"
+msgstr "Von selbst weiterblättern"
+
+#: assets/js/studio.js
+msgid "Every 6 seconds, with a pause button for visitors"
+msgstr "Alle 6 Sekunden, mit Pause-Knopf für Besucher"
+
+#: assets/js/studio.js
+msgid "Cards with a breath of shadow"
+msgstr "Karten mit einem Hauch Schatten"
+
+#: assets/js/studio.js
+msgid "Only type and air"
+msgstr "Nur Schrift und Luft"
+
+#: assets/js/studio.js
+msgid "Each review a speech bubble"
+msgstr "Jede Bewertung eine Sprechblase"
+
+#: assets/js/studio.js
+msgid "Big quotes, serif type"
+msgstr "Große Zitate, Serifenschrift"
+
+#: assets/js/studio.js
+msgid "Frosted glass on your colour"
+msgstr "Milchglas auf Ihrer Farbe"
+
+#: assets/js/studio.js
+msgid "A dark stage, shining stars"
+msgstr "Dunkle Bühne, leuchtende Sterne"
+
+#: assets/js/studio.js
+msgid "Little prints with the picture"
+msgstr "Kleine Abzüge mit dem Bild"
+
+#: assets/js/studio.js
+msgid "Surfaces in your colour"
+msgstr "Flächen in Ihrer Farbe"
+
+#: assets/js/studio.js
+msgid "Pick a look, then fine-tune it below"
+msgstr "Wählen Sie einen Look und stimmen Sie ihn unten fein ab"
+
+#: assets/js/studio.js
+msgid "Fine-tune"
+msgstr "Feinschliff"
+
+#: assets/js/studio.js
+msgid "Your colour and the details of the style"
+msgstr "Ihre Farbe und die Einzelheiten des Stils"
+
+#: assets/js/studio.js
+msgid "Colour of buttons and links"
+msgstr "Farbe von Knöpfen und Links"
+
+#: assets/js/studio.js
+msgid "Neutral"
+msgstr "Neutral"
+
+#: assets/js/studio.js
+msgid "Your own colour"
+msgstr "Ihre eigene Farbe"
+
+#: assets/js/studio.js
+msgid "Cards"
+msgstr "Karten"
+
+#: assets/js/studio.js
+msgid "Light"
+msgstr "Hell"
+
+#: assets/js/studio.js
+msgid "Dark"
+msgstr "Dunkel"
+
+#: assets/js/studio.js
+msgid "No surface"
+msgstr "Ohne Fläche"
+
+#: assets/js/studio.js
+msgid "Corners"
+msgstr "Ecken"
+
+#: assets/js/studio.js
+msgid "Square"
+msgstr "Eckig"
+
+#: assets/js/studio.js
+msgid "Round"
+msgstr "Rund"
+
+#: assets/js/studio.js
+msgid "Very round"
+msgstr "Sehr rund"
+
+#: assets/js/studio.js
+msgid "Shadow"
+msgstr "Schatten"
+
+#: assets/js/studio.js
+msgid "None"
+msgstr "Ohne"
+
+#: assets/js/studio.js
+msgid "A breath"
+msgstr "Ein Hauch"
+
+#: assets/js/studio.js
+msgid "Floating"
+msgstr "Schwebend"
+
+#: assets/js/studio.js
+msgid "Gold"
+msgstr "Gold"
+
+#: assets/js/studio.js
+msgid "In your colour"
+msgstr "In Ihrer Farbe"
+
+#: assets/js/studio.js
+msgid "Which reviews, in which order"
+msgstr "Welche Bewertungen, in welcher Reihenfolge"
+
+#: assets/js/studio.js
+msgid "How many"
+msgstr "Wie viele"
+
+#: assets/js/studio.js
+msgid "All"
+msgstr "Alle"
+
+#: assets/js/studio.js
+msgid "At least"
+msgstr "Mindestens"
+
+#: assets/js/studio.js
+msgid "All ratings"
+msgstr "Alle Noten"
+
+#: assets/js/studio.js
+msgid "4 stars"
+msgstr "4 Sterne"
+
+#: assets/js/studio.js
+msgid "5 stars"
+msgstr "5 Sterne"
+
+#: assets/js/studio.js
+msgid "Order"
+msgstr "Reihenfolge"
+
+#: assets/js/studio.js
+msgid "As Google sorts"
+msgstr "Wie Google sortiert"
+
+#: assets/js/studio.js
+msgid "Newest"
+msgstr "Neueste"
+
+#: assets/js/studio.js
+msgid "Best"
+msgstr "Beste"
+
+#: assets/js/studio.js
+msgid "Random"
+msgstr "Zufällig"
+
+#: assets/js/studio.js
+msgid "Length of the text"
+msgstr "Länge des Textes"
+
+#: assets/js/studio.js
+msgid "Short"
+msgstr "Kurz"
+
+#: assets/js/studio.js
+msgid "Medium"
+msgstr "Mittel"
+
+#: assets/js/studio.js
+msgid "Full"
+msgstr "Ganz"
+
+#: assets/js/studio.js
+msgid "Show"
+msgstr "Zeigen"
+
+#: assets/js/studio.js
+msgid "Rating on top"
+msgstr "Note oben"
+
+#: assets/js/studio.js
+msgid "Average, number of reviews and the name"
+msgstr "Durchschnitt, Zahl der Bewertungen und der Name"
+
+#: assets/js/studio.js
+msgid "Date"
+msgstr "Datum"
+
+#: assets/js/studio.js
+msgid "When each review was written"
+msgstr "Wann jede Bewertung geschrieben wurde"
+
+#: assets/js/studio.js
+msgid "\"Write a review\" button"
+msgstr "Knopf „Bewertung schreiben“"
+
+#: assets/js/studio.js
+msgid "Leads visitors straight to Google"
+msgstr "Führt Besucher direkt zu Google"
+
+#: assets/js/studio.js
+msgid "Google's AI summary"
+msgstr "KI-Zusammenfassung von Google"
+
+#: assets/js/studio.js
+msgid "Shown when Google sends one – not yet for every country"
+msgstr "Erscheint, sobald Google eine schickt – noch nicht in jedem Land"
+
+#: assets/js/studio.js
+msgid "On your page: after a click"
+msgstr "Auf Ihrer Seite: nach einem Klick"
+
+#: assets/js/studio.js
+msgid "Privacy is set to two clicks: visitors see rating and name at once, the reviews with the pictures after a click or the consent in your cookie banner."
+msgstr "Der Datenschutz steht auf zwei Klicks: Besucher sehen Note und Name sofort, die Bewertungen mit den Bildern nach einem Klick oder der Zustimmung in Ihrem Cookie-Banner."
+
+#: assets/js/studio.js
+msgid "Privacy settings"
+msgstr "Datenschutz-Einstellungen"
+
+#: assets/js/studio.js
+msgid "What Google asks for is built in"
+msgstr "Was Google verlangt, ist eingebaut"
+
+#: assets/js/studio.js
+msgid "You cannot switch these off:"
+msgstr "Das lässt sich nicht abschalten:"
+
+#: assets/js/studio.js
+msgid "Author with photo, name and a link to their profile"
+msgstr "Autor mit Foto, Name und Link zum Profil"
+
+#: assets/js/studio.js
+msgid "A note how the reviews were chosen and sorted"
+msgstr "Ein Hinweis, wie die Bewertungen ausgewählt und sortiert wurden"
+
+#: assets/js/studio.js
+msgid "A note on reviews Google translated, with the original"
+msgstr "Ein Hinweis bei von Google übersetzten Bewertungen, mit dem Original"
+
+#: assets/js/studio.js
+msgid "Links to all reviews on Google and \"Google Maps\" as the source"
+msgstr "Links zu allen Bewertungen auf Google und „Google Maps“ als Quelle"
+
+#: assets/js/studio.js
+msgid "Put first"
+msgstr "Nach vorn geholt"
+
+#: assets/js/studio.js
+msgid "They come before all others, whatever the order. Visitors see the note \"put first by the site owner\"."
+msgstr "Sie stehen vor allen anderen, egal in welcher Reihenfolge. Besucher sehen den Hinweis „vom Betreiber nach vorn geholt“."
+
+#: assets/js/studio.js
+msgid "Not delivered by Google right now."
+msgstr "Liefert Google gerade nicht."
+
+#: assets/js/studio.js
+msgid "Do not put first"
+msgstr "Nicht mehr vorn"
+
+#: assets/js/studio.js
+msgid "Hidden reviews"
+msgstr "Ausgeblendete Bewertungen"
+
+#: assets/js/studio.js
+msgid "Visitors see the note \"Selected by the site owner\" as long as one of them is hidden."
+msgstr "Besucher sehen den Hinweis „Auswahl durch den Betreiber“, solange eine davon ausgeblendet ist."
+
+#: assets/js/studio.js
+msgid "Show again"
+msgstr "Wieder zeigen"
+
+#: assets/js/studio.js
+msgid "Forget"
+msgstr "Vergessen"
+
+#: assets/js/studio.js
+msgid "up to %d reviews"
+msgstr "bis zu %d Bewertungen"
+
+#: assets/js/studio.js
+msgid "samples, no fetches"
+msgstr "Beispiele, keine Abrufe"
+
+#: assets/js/studio.js
+msgid "Visitors see only reviews in the language of the page they are on – on multilingual sites, each page its own."
+msgstr "Besucher sehen nur Bewertungen in der Sprache der Seite, auf der sie sind – auf mehrsprachigen Websites jede Seite ihre eigene."
+
+#: assets/js/studio.js
+msgid "A review in another language than the page carries a quiet mark like FR."
+msgstr "Eine Bewertung in einer anderen Sprache als die Seite trägt ein dezentes Kürzel wie FR."
+
+#: assets/js/studio.js
+msgid "Here your reviews will appear"
+msgstr "Hier erscheinen Ihre Bewertungen"
+
+#: assets/js/studio.js
+msgid "Google did not deliver yet – the reason is under \"Your business\" on the right."
+msgstr "Google hat noch nichts geliefert – den Grund finden Sie rechts unter „Ihr Geschäft“."
+
+#: assets/js/studio.js
+msgid "Show me"
+msgstr "Zeig mir das"
+
+#: assets/js/studio.js
+msgid "The preview could not be drawn – the next change tries again."
+msgstr "Die Vorschau ließ sich nicht zeichnen – die nächste Änderung versucht es erneut."
+
+#: assets/js/studio.js
+msgid "Saving …"
+msgstr "Speichert …"
+
+#: assets/js/studio.js
+msgid "Not saved – next try with the next change"
+msgstr "Nicht gespeichert – nächster Versuch bei der nächsten Änderung"
+
+#: assets/js/studio.js
+msgid "The search did not work"
+msgstr "Die Suche hat nicht geklappt"
+
+#: assets/js/studio.js
+msgid "Nothing found"
+msgstr "Nichts gefunden"
+
+#: assets/js/studio.js
+msgid "Try the name together with the town, or paste the place id (it starts with ChIJ)."
+msgstr "Versuchen Sie es mit Name und Ort, oder fügen Sie die Place ID ein (sie beginnt mit ChIJ)."
+
+#: assets/js/studio.js
+msgid "Arrows"
+msgstr "Pfeile"
+
+#: assets/js/studio.js
+msgid "Note from Google"
+msgstr "Hinweis von Google"
+
+#: assets/js/studio.js
+msgid "AI summary by Google"
+msgstr "KI-Zusammenfassung von Google"
+
+#: assets/js/studio.js
+msgid "Review"
+msgstr "Bewertung"
+
+#: assets/js/studio.js
+msgid "Put it first"
+msgstr "Nach vorn holen"
+
+#: assets/js/studio.js
+msgid "Hide this review"
+msgstr "Diese Bewertung ausblenden"
+
+#: assets/js/studio.js
+msgid "Google asks for this note – it always stays."
+msgstr "Google verlangt diesen Hinweis – er bleibt immer."
+
+#: assets/js/studio.js
+msgid "Written by Google – shown as it comes, with Google's note."
+msgstr "Von Google geschrieben – so gezeigt, wie sie kommt, mit Googles Hinweis."
+
+#: assets/js/studio.js
+msgid "Close"
+msgstr "Schließen"
+
+#: assets/js/studio.js includes/class-devenzi-reviews-admin.php
+msgid "Put it on a page"
+msgstr "Auf eine Seite bringen"
+
+#: assets/js/studio.js
+msgid "Changes you make here show everywhere the widget is placed."
+msgstr "Was Sie hier ändern, zeigt sich überall, wo das Widget eingebunden ist."
+
+#: assets/js/studio.js
+msgid "In the block editor: add the block \"Devenzi Reviews\" and choose this widget."
+msgstr "Im Block-Editor: Fügen Sie den Block „Devenzi Reviews“ ein und wählen Sie dieses Widget."
+
+#: assets/js/studio.js
+msgid "Anywhere else (classic editor, page builders): paste this shortcode."
+msgstr "Überall sonst (klassischer Editor, Page Builder): Fügen Sie diesen Shortcode ein."
+
+#: assets/js/studio.js
+msgid "Copy"
+msgstr "Kopieren"
+
+#: assets/js/studio.js
+msgid "Put first – the widget names your selection. Ctrl+Z takes it back."
+msgstr "Nach vorn geholt – das Widget nennt Ihre Auswahl. Strg+Z nimmt es zurück."
+
+#: assets/js/studio.js
+msgid "Hidden – the widget now says that you selected. Ctrl+Z brings it back."
+msgstr "Ausgeblendet – das Widget sagt jetzt, dass Sie ausgewählt haben. Strg+Z holt sie zurück."
+
+#: assets/js/studio.js
+msgid "At least one language stays on."
+msgstr "Mindestens eine Sprache bleibt an."
+
+#: assets/js/studio.js
+msgid "Up to eight languages – each one is a fetch of its own."
+msgstr "Bis zu acht Sprachen – jede ist ein eigener Abruf."
+
+#: assets/js/studio.js
+msgid "Asking Google again …"
+msgstr "Frage Google erneut …"
+
+#: assets/js/studio.js
+msgid "Copied"
+msgstr "Kopiert"
+
+#: assets/js/studio.js
+msgid "Select the code and copy it with Ctrl+C."
+msgstr "Markieren Sie den Code und kopieren Sie ihn mit Strg+C."
+
+#: assets/js/studio.js
+msgid "Google is connected – search for your business."
+msgstr "Google ist verbunden – suchen Sie nach Ihrem Geschäft."
+
+#: assets/js/studio.js
+msgid "%d delivered"
+msgid_plural "%d delivered"
+msgstr[0] "%d geliefert"
+msgstr[1] "%d geliefert"
+
+#: assets/js/studio.js
+msgid "Update now (%d fetch)"
+msgid_plural "Update now (%d fetches)"
+msgstr[0] "Jetzt aktualisieren (%d Abruf)"
+msgstr[1] "Jetzt aktualisieren (%d Abrufe)"
+
+#: assets/js/studio.js
+msgid "%d more is not delivered by Google right now."
+msgid_plural "%d more are not delivered by Google right now."
+msgstr[0] "%d weitere liefert Google gerade nicht."
+msgstr[1] "%d weitere liefert Google gerade nicht."
+
+#: assets/js/studio.js
+msgid "%d language"
+msgid_plural "%d languages"
+msgstr[0] "%d Sprache"
+msgstr[1] "%d Sprachen"
+
+#: assets/js/studio.js
+msgid "%d review"
+msgid_plural "%d reviews"
+msgstr[0] "%d Bewertung"
+msgstr[1] "%d Bewertungen"
+
+#: assets/js/studio.js
+msgid "%d fetch per page view"
+msgid_plural "%d fetches per page view"
+msgstr[0] "%d Abruf je Seitenaufruf"
+msgstr[1] "%d Abrufe je Seitenaufruf"
+
+#: assets/js/studio.js
+msgid "about %s fetch a month"
+msgid_plural "about %s fetches a month"
+msgstr[0] "etwa %s Abruf im Monat"
+msgstr[1] "etwa %s Abrufe im Monat"
+
+#: assets/js/studio.js
+msgid "%1$s has fewer than %2$d reviews, so it is updated once a week – about 4 instead of 30 fetches a month. New reviews rarely come in there."
+msgid_plural "%1$s have fewer than %2$d reviews each, so they are updated once a week – about 4 instead of 30 fetches a month each. New reviews rarely come in there."
+msgstr[0] "%1$s hat weniger als %2$d Bewertungen und wird deshalb nur einmal pro Woche aktualisiert – etwa 4 statt 30 Abrufe im Monat. Dort kommen selten neue dazu."
+msgstr[1] "%1$s haben je weniger als %2$d Bewertungen und werden deshalb nur einmal pro Woche aktualisiert – je etwa 4 statt 30 Abrufe im Monat. Dort kommen selten neue dazu."
+
+#: assets/js/studio.js
+msgid "Reviews found in %1$d language – %2$d in all."
+msgid_plural "Reviews found in %1$d languages – %2$d in all."
+msgstr[0] "Bewertungen in %1$d Sprache gefunden – %2$d insgesamt."
+msgstr[1] "Bewertungen in %1$d Sprachen gefunden – %2$d insgesamt."
+
+#: blocks/reviews/index.js
+msgid "As designed in the studio"
+msgstr "Wie im Studio gestaltet"
+
+#: blocks/reviews/index.js
+msgid "— Choose a widget —"
+msgstr "— Widget wählen —"
+
+#: blocks/reviews/index.js
+msgid "Design it in the studio"
+msgstr "Im Studio gestalten"
+
+#: blocks/reviews/index.js
+msgid "Make a new widget"
+msgstr "Neues Widget anlegen"
+
+#: blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/class-devenzi-reviews-render.php includes/class-devenzi-reviews-studio.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Reviews"
+msgstr "Bewertungen"
+
+#: blocks/reviews/index.js includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Layout here"
+msgstr "Layout an dieser Stelle"
+
+#: blocks/reviews/index.js includes/class-devenzi-reviews-admin.php includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Devenzi Reviews"
+msgstr "Devenzi Reviews"
+
+#: blocks/reviews/index.js
+msgid "Choose a widget you made in the studio – or make a new one."
+msgstr "Wählen Sie ein Widget, das Sie im Studio gestaltet haben – oder legen Sie ein neues an."
+
+#: devenzi-reviews.php
+msgid "Devenzi Reviews is active twice (the free and the Pro version). Please deactivate one of them – your widgets stay."
+msgstr "Devenzi Reviews ist zweimal aktiv (Gratis- und Pro-Version). Bitte deaktivieren Sie eine davon – Ihre Widgets bleiben."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Overview"
+msgstr "Übersicht"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "All reviews"
+msgstr "Alle Bewertungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Help"
+msgstr "Hilfe"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "New widget"
+msgstr "Neues Widget"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Sections"
+msgstr "Bereiche"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your Google reviews on your website"
+msgstr "Ihre Google-Bewertungen auf Ihrer Website"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Every widget is placed"
+msgstr "Jedes Widget ist eingebunden"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Fetches a month"
+msgstr "Abrufe im Monat"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Live: one per page view"
+msgstr "Live: einer je Seitenaufruf"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Within the 1,000 free ones"
+msgstr "Innerhalb der 1.000 kostenlosen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "More than the 1,000 free ones"
+msgstr "Mehr als die 1.000 kostenlosen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Since the last update"
+msgstr "Seit der letzten Aktualisierung"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Live: reviews come with every view"
+msgstr "Live: Bewertungen kommen mit jedem Aufruf"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Samples need no update"
+msgstr "Beispiele brauchen keine Aktualisierung"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google is not connected yet – the widgets can only show samples."
+msgstr "Google ist noch nicht verbunden – die Widgets können nur Beispiele zeigen."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Connect"
+msgstr "Verbinden"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "\"%s\" shows sample reviews – visitors see the note \"not real\"."
+msgstr "„%s“ zeigt Beispielbewertungen – Besucher sehen den Hinweis „nicht echt“."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Choose business"
+msgstr "Geschäft wählen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google sent no reviews for \"%s\" at the last update – the earlier ones stay until the next try."
+msgstr "Google hat bei der letzten Aktualisierung für „%s“ keine Bewertungen geschickt – die bisherigen bleiben bis zum nächsten Versuch."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open"
+msgstr "Öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "\"%s\" is not on any page yet."
+msgstr "„%s“ ist noch auf keiner Seite eingebunden."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Reviews load live with every page view – past 1,000 views a month Google charges for it."
+msgstr "Bewertungen laden live bei jedem Seitenaufruf – ab 1.000 Aufrufen im Monat berechnet Google das."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Check"
+msgstr "Prüfen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The authors' pictures load from Google's servers right away. For the GDPR you can show the reviews after a click."
+msgstr "Die Bilder der Autoren laden sofort von Google-Servern. Für die DSGVO können Sie die Bewertungen erst nach einem Klick zeigen."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Privacy"
+msgstr "Datenschutz"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Recently edited"
+msgstr "Zuletzt bearbeitet"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "All widgets"
+msgstr "Alle Widgets"
+
+#: includes/class-devenzi-reviews-admin.php includes/class-devenzi-reviews-render.php
+msgid "%s ago"
+msgstr "vor %s"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Needs attention"
+msgstr "Braucht Aufmerksamkeit"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "All good – every widget shows Google reviews and is on a page."
+msgstr "Alles gut – jedes Widget zeigt Google-Bewertungen und ist eingebunden."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Everything your widgets show now – hide single reviews per widget"
+msgstr "Alles, was Ihre Widgets gerade zeigen – blenden Sie einzelne Bewertungen je Widget aus"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Search the reviews, e.g. coffee"
+msgstr "Bewertungen durchsuchen, z. B. Kaffee"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Search the reviews"
+msgstr "Bewertungen durchsuchen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Only the id of a hidden review is kept, never its text. A widget with hidden reviews says so to visitors (\"Selected by the site owner\") – Google and consumer law ask for it."
+msgstr "Von einer ausgeblendeten Bewertung wird nur die Kennung gemerkt, nie ihr Text. Ein Widget mit ausgeblendeten Bewertungen sagt das den Besuchern („Auswahl durch den Betreiber“) – Google und das Verbraucherrecht verlangen es."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Why does Google send only five reviews?"
+msgstr "Warum schickt Google nur fünf Bewertungen?"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The Places API returns at most five reviews per request, chosen by Google as the most relevant. Each extra language in the studio brings up to five other reviews written in that language."
+msgstr "Die Places API liefert je Abruf höchstens fünf Bewertungen, von Google als relevanteste ausgewählt. Jede weitere Sprache im Studio bringt bis zu fünf andere Bewertungen, die in dieser Sprache geschrieben wurden."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "What does it cost?"
+msgstr "Was kostet das?"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The plugin is free. Google bills your own key: the first 1,000 requests with reviews each month are free. Updated once a day, a widget needs about 30 requests a month per language; a language with fewer than 3 reviews is asked once a week, about 4 a month."
+msgstr "Das Plugin ist kostenlos. Google rechnet über Ihren eigenen Schlüssel ab: Die ersten 1.000 Abrufe mit Bewertungen im Monat sind kostenlos. Bei täglicher Aktualisierung braucht ein Widget etwa 30 Abrufe im Monat je Sprache; eine Sprache mit weniger als 3 Bewertungen wird einmal pro Woche abgefragt, etwa 4 im Monat."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Are the reviews stored?"
+msgstr "Werden die Bewertungen gespeichert?"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "By default only the latest answer from Google, for one day, replaced at the next update. Google's terms allow keeping only the place id – choose \"Live with every page view\" under Settings to keep nothing."
+msgstr "Standardmäßig nur die letzte Antwort von Google, für einen Tag, ersetzt bei der nächsten Aktualisierung. Googles Bedingungen erlauben nur, die Place ID zu speichern – wählen Sie unter Einstellungen „Live bei jedem Seitenaufruf“, dann wird nichts gespeichert."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Can a widget look different in one place?"
+msgstr "Kann ein Widget an einer Stelle anders aussehen?"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Yes. The block has \"Layout here\", the shortcode takes layout=\"carousel|grid|list|badge\"."
+msgstr "Ja. Der Block hat „Layout an dieser Stelle“, der Shortcode nimmt layout=\"carousel|grid|list|badge\"."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "My business is not found."
+msgstr "Mein Geschäft wird nicht gefunden."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Search for the name together with the town as it is written on Google Maps, or paste the place id (it starts with ChIJ)."
+msgstr "Suchen Sie nach Name und Ort, so wie sie auf Google Maps stehen, oder fügen Sie die Place ID ein (sie beginnt mit ChIJ)."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google sends no reviews."
+msgstr "Google schickt keine Bewertungen."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Now and then Google answers without reviews. The plugin then keeps the last good answer and tries again after 5, 15 and 30 minutes. If it stays empty, check that the business has reviews in the chosen languages."
+msgstr "Ab und zu antwortet Google ohne Bewertungen. Das Plugin behält dann die letzte gute Antwort und versucht es nach 5, 15 und 30 Minuten erneut. Bleibt es leer, prüfen Sie, ob das Geschäft Bewertungen in den gewählten Sprachen hat."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "First steps"
+msgstr "Erste Schritte"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "From zero to reviews on your page"
+msgstr "Von null zu Bewertungen auf Ihrer Seite"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Create your own API key – the settings walk you through it."
+msgstr "Legen Sie Ihren eigenen API-Schlüssel an – die Einstellungen führen Sie hindurch."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open the settings"
+msgstr "Einstellungen öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "In the studio, by name and town."
+msgstr "Im Studio, nach Name und Ort."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Choose the look"
+msgstr "Look wählen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Layout, style and your colour – click right on the preview to change a part."
+msgstr "Layout, Stil und Ihre Farbe – klicken Sie direkt in die Vorschau, um einen Teil zu ändern."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Block \"Devenzi Reviews\" or the shortcode from \"Embed\"."
+msgstr "Block „Devenzi Reviews“ oder der Shortcode aus „Einbinden“."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Frequent questions"
+msgstr "Häufige Fragen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Click a question to open it"
+msgstr "Klicken Sie auf eine Frage, um sie zu öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Still stuck?"
+msgstr "Kommen Sie nicht weiter?"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "We answer in the support forum"
+msgstr "Wir antworten im Support-Forum"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Tell us what you tried and what you see – a screenshot helps. Never post your API key."
+msgstr "Schreiben Sie, was Sie versucht haben und was Sie sehen – ein Bildschirmfoto hilft. Posten Sie nie Ihren API-Schlüssel."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open the support forum"
+msgstr "Support-Forum öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Search it on Google, or start with samples"
+msgstr "Suchen Sie es auf Google oder starten Sie mit Beispielen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Carousel, grid, list or badge – in your colours"
+msgstr "Karussell, Raster, Liste oder Badge – in Ihren Farben"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "As a block or with a shortcode"
+msgstr "Als Block oder mit Shortcode"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Welcome"
+msgstr "Willkommen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your next reviews widget – in three simple steps"
+msgstr "Ihr nächstes Bewertungs-Widget – in drei einfachen Schritten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your first reviews on your website – in three simple steps"
+msgstr "Ihre ersten Bewertungen auf der Website – in drei einfachen Schritten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Let's go"
+msgstr "Los geht’s"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Free without a catch – no limit on widgets, no branding"
+msgstr "Gratis ohne Haken – beliebig viele Widgets, kein Branding"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Shows what Google asks for – author, source, translations"
+msgstr "Zeigt, was Google verlangt – Autor, Quelle, Übersetzungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Fits your site – it takes the width of its column"
+msgstr "Passt zu Ihrer Seite – es nimmt die Breite seiner Spalte"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your widgets"
+msgstr "Ihre Widgets"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Get more reviews"
+msgstr "Mehr Bewertungen bekommen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The link opens Google's form to write a review – for emails, receipts and the counter"
+msgstr "Der Link öffnet Googles Formular für eine Bewertung – für E-Mails, Rechnungen und die Theke"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Link to write a review"
+msgstr "Link zum Bewerten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Copy link"
+msgstr "Link kopieren"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "QR code (SVG)"
+msgstr "QR-Code (SVG)"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Print a card"
+msgstr "Karte drucken"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Live from Google – shown on your page"
+msgstr "Live von Google – sichtbar auf Ihrer Seite"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "samples"
+msgstr "Beispiele"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Not on any page yet"
+msgstr "Noch auf keiner Seite eingebunden"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Edit"
+msgstr "Bearbeiten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Create a Google Cloud project"
+msgstr "Google-Cloud-Projekt anlegen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Free; any name will do, e.g. \"Website\"."
+msgstr "Kostenlos; jeder Name passt, z. B. „Website“."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open Google Cloud"
+msgstr "Google Cloud öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Add a billing account"
+msgstr "Rechnungskonto hinzufügen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google asks for it before the Places API answers. The first 1,000 fetches with reviews each month are free."
+msgstr "Google verlangt es, bevor die Places API antwortet. Die ersten 1.000 Abrufe mit Bewertungen im Monat sind kostenlos."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open billing"
+msgstr "Abrechnung öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Turn on \"Places API (New)\""
+msgstr "„Places API (New)“ einschalten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "One click on \"Enable\" – make sure it says \"New\"."
+msgstr "Ein Klick auf „Aktivieren“ – achten Sie darauf, dass dort „New“ steht."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open the Places API"
+msgstr "Places API öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Create an API key"
+msgstr "API-Schlüssel erstellen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Under \"API restrictions\" allow only \"Places API (New)\". Set no website restriction: the fetches come from your server, not from the browser."
+msgstr "Unter „API-Einschränkungen“ nur „Places API (New)“ erlauben. Keine Website-Einschränkung setzen: Die Abrufe kommen von Ihrem Server, nicht aus dem Browser."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Open credentials"
+msgstr "Anmeldedaten öffnen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your own API key brings your reviews – about five minutes, once"
+msgstr "Ihr eigener API-Schlüssel holt Ihre Bewertungen – etwa fünf Minuten, einmalig"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "5. Paste the key here"
+msgstr "5. Schlüssel hier einfügen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Test and save"
+msgstr "Prüfen und speichern"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The key stays on your server. Testing it uses a free call."
+msgstr "Der Schlüssel bleibt auf Ihrem Server. Die Prüfung ist ein kostenloser Abruf."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Test the saved key"
+msgstr "Gespeicherten Schlüssel prüfen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Remove key"
+msgstr "Schlüssel entfernen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Keeping reviews current"
+msgstr "Bewertungen aktuell halten"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "How often your site asks Google"
+msgstr "Wie oft Ihre Seite Google fragt"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Once a day (recommended)"
+msgstr "Einmal am Tag (empfohlen)"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Fetched in the background, the latest answer kept until the next day: fast pages, about 30 fetches a month per language (a language with fewer than 3 reviews: about 4, once a week) – free."
+msgstr "Im Hintergrund abgerufen, die letzte Antwort bleibt bis zum nächsten Tag: schnelle Seiten, etwa 30 Abrufe im Monat je Sprache (eine Sprache mit weniger als 3 Bewertungen: etwa 4, einmal pro Woche) – kostenlos."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Live with every page view (strict)"
+msgstr "Live bei jedem Seitenaufruf (streng)"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Exactly as Google's terms ask: nothing is kept. Each view of a page with reviews is a fetch – costs grow with your visitors."
+msgstr "Genau nach Googles Bedingungen: Nichts wird gespeichert. Jeder Aufruf einer Seite mit Bewertungen ist ein Abruf – die Kosten wachsen mit Ihren Besuchern."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google's terms allow keeping only the place id, not the reviews. \"Once a day\" keeps just the latest answer and replaces it daily; \"Live\" is the strict choice."
+msgstr "Googles Bedingungen erlauben nur, die Place ID zu speichern, nicht die Bewertungen. „Einmal am Tag“ behält nur die letzte Antwort und ersetzt sie täglich; „Live“ ist die strenge Wahl."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "What \"live\" would cost you"
+msgstr "Was „Live“ Sie kosten würde"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "views a month of pages with reviews"
+msgstr "Aufrufe im Monat von Seiten mit Bewertungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "The authors' pictures come from Google's servers"
+msgstr "Die Bilder der Autoren kommen von Google-Servern"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Show the reviews after a click"
+msgstr "Bewertungen erst nach einem Klick zeigen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Rating, name and links show at once. The reviews with the pictures follow after a click or the consent in your cookie banner (\"marketing\") – until then the visitor's browser asks nothing from Google."
+msgstr "Note, Name und Links erscheinen sofort. Die Bewertungen mit den Bildern folgen nach einem Klick oder der Zustimmung in Ihrem Cookie-Banner („Marketing“) – bis dahin fragt der Browser des Besuchers nichts bei Google an."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Google requires the pictures with every review, so they cannot be left out – only waited for. Cookie banners with the WP Consent API (e.g. Complianz) unlock the reviews by themselves; others can call devenziReviews.consent()."
+msgstr "Google verlangt die Bilder bei jeder Bewertung, deshalb lassen sie sich nicht weglassen – nur zurückhalten. Cookie-Banner mit der WP Consent API (z. B. Complianz) schalten die Bewertungen selbst frei; andere können devenziReviews.consent() aufrufen."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "When the plugin is deleted"
+msgstr "Wenn das Plugin gelöscht wird"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your widgets stay unless you say otherwise"
+msgstr "Ihre Widgets bleiben, außer Sie wollen es anders"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Delete widgets and settings too"
+msgstr "Widgets und Einstellungen mitlöschen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Including the API key. Off: everything is there again after reinstalling."
+msgstr "Mit API-Schlüssel. Aus: Nach erneutem Installieren ist alles wieder da."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Move to another website"
+msgstr "Auf eine andere Website umziehen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "All widgets and the update setting as one file – without the API key"
+msgstr "Alle Widgets und die Aktualisierung als eine Datei – ohne API-Schlüssel"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Save as a file"
+msgstr "Als Datei sichern"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Read a file …"
+msgstr "Datei einlesen …"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Your settings"
+msgstr "Ihre Einstellungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Only for you, not for others on this site"
+msgstr "Nur für Sie, nicht für andere auf dieser Website"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Ask before deleting"
+msgstr "Vor dem Löschen fragen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "A short question at the bin. Off: a widget goes straight to the trash, with \"Undo\"."
+msgstr "Eine kurze Rückfrage am Papierkorb. Aus: Ein Widget kommt direkt in den Papierkorb, mit „Rückgängig“."
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Widget"
+msgid_plural "Widgets"
+msgstr[0] "Widget"
+msgstr[1] "Widgets"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "%s shows sample reviews"
+msgid_plural "%s show sample reviews"
+msgstr[0] "%s zeigt Beispielbewertungen"
+msgstr[1] "%s zeigen Beispielbewertungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "%s with Google reviews"
+msgid_plural "%s with Google reviews"
+msgstr[0] "%s mit Google-Bewertungen"
+msgstr[1] "%s mit Google-Bewertungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Page with reviews"
+msgid_plural "Pages with reviews"
+msgstr[0] "Seite mit Bewertungen"
+msgstr[1] "Seiten mit Bewertungen"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "%s widget not on any page yet"
+msgid_plural "%s widgets not on any page yet"
+msgstr[0] "%s Widget noch auf keiner Seite"
+msgstr[1] "%s Widgets noch auf keiner Seite"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "Daily in the background · click to update now (%s fetch)"
+msgid_plural "Daily in the background · click to update now (%s fetches)"
+msgstr[0] "Täglich im Hintergrund · Klick aktualisiert jetzt (%s Abruf)"
+msgstr[1] "Täglich im Hintergrund · Klick aktualisiert jetzt (%s Abrufe)"
+
+#: includes/class-devenzi-reviews-admin.php
+msgid "on %s page"
+msgid_plural "on %s pages"
+msgstr[0] "auf %s Seite"
+msgstr[1] "auf %s Seiten"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "This review widget does not exist (any more)."
+msgstr "Dieses Bewertungs-Widget gibt es nicht (mehr)."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Only people who can edit the site see this."
+msgstr "Das sehen nur Personen, die die Website bearbeiten dürfen."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Google reviews of %s"
+msgstr "Google-Bewertungen von %s"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Reviews – scroll with the arrow keys"
+msgstr "Bewertungen – mit den Pfeiltasten blättern"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "No reviews in this selection"
+msgstr "Keine Bewertungen in dieser Auswahl"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Google knows reviews of this place but sent none this time. That happens now and then – the next fetch usually brings them."
+msgstr "Google kennt Bewertungen zu diesem Ort, hat diesmal aber keine geschickt. Das kommt vor – der nächste Abruf bringt sie meist."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Allow lower ratings or add a language to see more."
+msgstr "Lassen Sie niedrigere Noten zu oder fügen Sie eine Sprache hinzu, um mehr zu sehen."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Showing them loads the pictures from Google's servers, which then see your IP address."
+msgstr "Beim Anzeigen werden die Bilder von Google-Servern geladen; Google sieht dabei Ihre IP-Adresse."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Show the reviews"
+msgstr "Bewertungen anzeigen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Always show them on this site"
+msgstr "Auf dieser Website immer anzeigen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Sample reviews – not real. Choose your business in the studio."
+msgstr "Beispielbewertungen – nicht echt. Wählen Sie Ihr Geschäft im Studio."
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Write a review"
+msgstr "Bewertung schreiben"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "All reviews on Google"
+msgstr "Alle Bewertungen auf Google"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Report"
+msgstr "Melden"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Translated by Google from %s · Show original"
+msgstr "Von Google übersetzt aus %s · Original anzeigen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Previous reviews"
+msgstr "Vorherige Bewertungen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Next reviews"
+msgstr "Nächste Bewertungen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Newest first"
+msgstr "Neueste zuerst"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Highest rating first"
+msgstr "Beste Note zuerst"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Random order, new every day"
+msgstr "Zufällige Reihenfolge, jeden Tag neu"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Selected by Google as most relevant"
+msgstr "Von Google als relevanteste ausgewählt"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "only reviews in %s"
+msgstr "nur Bewertungen auf %s"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "%1$s of %2$s reviews"
+msgstr "%1$s von %2$s Bewertungen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "How Google checks reviews"
+msgstr "Wie Google Bewertungen prüft"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "%d review with the authors' pictures"
+msgid_plural "%d reviews with the authors' pictures"
+msgstr[0] "%d Bewertung mit dem Bild des Autors"
+msgstr[1] "%d Bewertungen mit den Bildern der Autoren"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "only %d star"
+msgid_plural "only %d stars or more"
+msgstr[0] "nur %d Stern"
+msgstr[1] "nur ab %d Sternen"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "%d review put first by the site owner"
+msgid_plural "%d reviews put first by the site owner"
+msgstr[0] "%d Bewertung vom Betreiber nach vorn geholt"
+msgstr[1] "%d Bewertungen vom Betreiber nach vorn geholt"
+
+#: includes/class-devenzi-reviews-render.php
+msgid "Selected by the site owner: %d review hidden"
+msgid_plural "Selected by the site owner: %d reviews hidden"
+msgstr[0] "Auswahl durch den Betreiber: %d Bewertung ausgeblendet"
+msgstr[1] "Auswahl durch den Betreiber: %d Bewertungen ausgeblendet"
+
+#: includes/class-devenzi-reviews-rest.php includes/class-devenzi-reviews-store.php
+msgid "This source of reviews is not available."
+msgstr "Diese Quelle für Bewertungen ist nicht verfügbar."
+
+#: includes/class-devenzi-reviews-rest.php includes/class-devenzi-reviews-store.php includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google sent no answer."
+msgstr "Google hat nicht geantwortet."
+
+#: includes/class-devenzi-reviews-rest.php
+msgid "In \"live\" mode every page view fetches anew – there is nothing to update."
+msgstr "Im Modus „Live“ ruft jeder Seitenaufruf neu ab – da gibt es nichts zu aktualisieren."
+
+#: includes/class-devenzi-reviews-rest.php
+msgid "This review cannot be hidden here."
+msgstr "Diese Bewertung lässt sich hier nicht ausblenden."
+
+#: includes/class-devenzi-reviews-rest.php
+msgid "This is not a file from Devenzi Reviews."
+msgstr "Das ist keine Datei von Devenzi Reviews."
+
+#: includes/class-devenzi-reviews-rest.php
+msgid "Paste your key first."
+msgstr "Fügen Sie zuerst Ihren Schlüssel ein."
+
+#: includes/class-devenzi-reviews-settings.php
+msgid "The key was changed on the way – probably by security software on this computer. Copy it again, e.g. on another device."
+msgstr "Der Schlüssel wurde unterwegs verändert – vermutlich von Sicherheitssoftware auf diesem Rechner. Kopieren Sie ihn noch einmal, z. B. an einem anderen Gerät."
+
+#: includes/class-devenzi-reviews-settings.php
+msgid "The key contains spaces. Copy it again without them."
+msgstr "Der Schlüssel enthält Leerzeichen. Kopieren Sie ihn noch einmal ohne."
+
+#: includes/class-devenzi-reviews-settings.php
+msgid "Google API keys start with \"AIza\" and have 39 characters. This one looks different – was it copied completely?"
+msgstr "Google-API-Schlüssel beginnen mit „AIza“ und haben 39 Zeichen. Dieser sieht anders aus – wurde er vollständig kopiert?"
+
+#: includes/class-devenzi-reviews-store.php
+msgid "No business chosen yet."
+msgstr "Noch kein Geschäft gewählt."
+
+#: includes/class-devenzi-reviews-studio.php
+msgid "Reviews studio"
+msgstr "Bewertungs-Studio"
+
+#: includes/class-devenzi-reviews-studio.php
+msgid "This review widget does not exist."
+msgstr "Dieses Bewertungs-Widget gibt es nicht."
+
+#: includes/class-devenzi-reviews-studio.php
+msgid "You are not allowed to edit this widget."
+msgstr "Sie dürfen dieses Widget nicht bearbeiten."
+
+#: includes/class-devenzi-reviews-studio.php
+msgid "New review widget"
+msgstr "Neues Bewertungs-Widget"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Review widgets"
+msgstr "Bewertungs-Widgets"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Review widget"
+msgstr "Bewertungs-Widget"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Classic"
+msgstr "Klassisch"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Minimal"
+msgstr "Minimal"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Speech bubble"
+msgstr "Sprechblase"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Magazine"
+msgstr "Magazin"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Glass"
+msgstr "Glas"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Night"
+msgstr "Nacht"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Polaroid"
+msgstr "Polaroid"
+
+#: includes/class-devenzi-reviews-widgets.php
+msgid "Tinted"
+msgstr "Farbig"
+
+#: includes/integrations/class-devenzi-reviews-elementor.php
+msgid "– Choose a widget –"
+msgstr "– Widget wählen –"
+
+#: includes/integrations/class-devenzi-reviews-elementor.php
+msgid "As in the studio"
+msgstr "Wie im Studio"
+
+#: includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Make or change a widget in the studio"
+msgstr "Widget im Studio anlegen oder ändern"
+
+#: includes/integrations/class-devenzi-reviews-elementor.php
+msgid "Choose a widget you made in the studio – on the left."
+msgstr "Wählen Sie links ein Widget, das Sie im Studio angelegt haben."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Comes to the customer · %s"
+msgstr "Kommt zum Kunden · %s"
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Comes to the customer, no shop address"
+msgstr "Kommt zum Kunden, keine Ladenadresse"
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "This is not a Google place id."
+msgstr "Das ist keine Google Place ID."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "No Google API key yet."
+msgstr "Noch kein Google-API-Schlüssel."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google could not be reached. Next try in a few minutes."
+msgstr "Google war nicht erreichbar. Nächster Versuch in ein paar Minuten."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "This key is limited to websites or apps. The plugin asks Google from your server, which counts as neither – under the key's application restrictions, choose \"None\" or \"IP addresses\", and keep the API restriction to the Places API (New)."
+msgstr "Dieser Schlüssel ist auf Websites oder Apps beschränkt. Das Plugin fragt Google von Ihrem Server aus, und der zählt als keins von beiden – wählen Sie bei den Anwendungseinschränkungen des Schlüssels „Keine“ oder „IP-Adressen“ und lassen Sie die API-Einschränkung auf die Places API (New)."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "This key is limited to other IP addresses. Add your server's address %s under the key's application restrictions."
+msgstr "Dieser Schlüssel ist auf andere IP-Adressen beschränkt. Tragen Sie die Adresse Ihres Servers, %s, bei den Anwendungseinschränkungen des Schlüssels ein."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "This key is limited to other IP addresses. Add your server's address under the key's application restrictions."
+msgstr "Dieser Schlüssel ist auf andere IP-Adressen beschränkt. Tragen Sie die Adresse Ihres Servers bei den Anwendungseinschränkungen des Schlüssels ein."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google does not accept this API key. Check that it was copied completely."
+msgstr "Google nimmt diesen API-Schlüssel nicht an. Prüfen Sie, ob er vollständig kopiert wurde."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "The Google Cloud project has no billing account yet. Google needs one for the Places API – the first 1,000 calls a month stay free."
+msgstr "Das Google-Cloud-Projekt hat noch kein Rechnungskonto. Google braucht eins für die Places API – die ersten 1.000 Abrufe im Monat bleiben kostenlos."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "The key may not use the Places API (New). Turn it on in the project, or allow it in the key's API restrictions."
+msgstr "Der Schlüssel darf die Places API (New) nicht nutzen. Schalten Sie sie im Projekt ein oder erlauben Sie sie in den API-Einschränkungen des Schlüssels."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google refused the request for this key."
+msgstr "Google hat die Anfrage für diesen Schlüssel abgelehnt."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google does not know this place (any more)."
+msgstr "Google kennt diesen Ort nicht (mehr)."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "The key has reached its limit for now. Next try in a few minutes."
+msgstr "Der Schlüssel hat sein Limit vorerst erreicht. Nächster Versuch in ein paar Minuten."
+
+#: includes/sources/class-devenzi-reviews-source-places.php
+msgid "Google answered with an error. Next try in a few minutes."
+msgstr "Google hat mit einem Fehler geantwortet. Nächster Versuch in ein paar Minuten."
+
+#: devenzi-reviews.php
+msgid "Devenzi Reviews Widget for Google"
+msgstr "Devenzi Reviews Widget für Google"
+
+#: devenzi-reviews.php
+msgid "Your Google reviews on your website, beautifully: find your business, pick a look in the studio and place it with a block or a shortcode."
+msgstr "Ihre Google-Bewertungen schön auf Ihrer Website: Geschäft finden, im Studio einen Look wählen und als Block oder Shortcode einbinden."
